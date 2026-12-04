@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "release_date": "2026-12-04",
+  "source_data": {
+    "raw_tactile_captures": 35,
+    "raw_visual_images": 862,
+    "visual_training_images": 596,
+    "visual_validation_images": 266,
+    "tactile_training_windows": 13091,
+    "tactile_validation_windows": 5272
+  },
+  "software_recomputed": {
+    "mnist": {
+      "status": "PASS",
+      "dataset": "mnist",
+      "images": 10000,
+      "correct": 9695,
+      "accuracy": 0.9695,
+      "saved_predictions_exact": true,
+      "seed_rule": "20263102 + zero-based official test index",
+      "scope": "Integer software evaluation; not RTL or board testing."
+    },
+    "fashion_mnist": {
+      "status": "PASS",
+      "dataset": "fashion_mnist",
+      "images": 10000,
+      "correct": 8679,
+      "accuracy": 0.8679,
+      "saved_predictions_exact": true,
+      "seed_rule": "20263102 + zero-based official test index",
+      "scope": "Integer software evaluation; not RTL or board testing."
+    },
+    "fusion": {
+      "status": "PASS",
+      "samples": 5272,
+      "correct": 5163,
+      "accuracy": 0.9793247344461306,
+      "all_class_scores_exact": true,
+      "raw_captures_checked": true,
+      "scope": "Integer software on class-paired checkpoint-selection validation; not an independent specimen test."
+    }
+  },
+  "relocated_rtl_simulations": {
+    "mnist/rtl35": "PASS",
+    "mnist/continuous10": "PASS",
+    "fashion_mnist/rtl35": "PASS",
+    "fashion_mnist/continuous10": "PASS"
+  },
+  "raw_force_resampling": "All 35 CSVs agree with the original cached train and validation arrays.",
+  "byte_identical_files": 1061,
+  "new_measurements": "Release software evaluations and relocated RTL simulations only; no new training, routing, XSim netlist or power run.",
+  "not_included": [
+    "Official public dataset archives",
+    "Publisher article PDFs",
+    "Vendor simulation libraries and SDKs",
+    "Vivado caches, checkpoints, netlists and waveforms",
+    "Full Loongson SoC source",
+    "Pretrained CNN checkpoint"
+  ]
+}

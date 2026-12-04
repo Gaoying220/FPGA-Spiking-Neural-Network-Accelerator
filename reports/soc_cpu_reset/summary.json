@@ -1,0 +1,143 @@
+{
+  "created_local": "2026-11-08T18:08:50.044099+08:00",
+  "project": "<original_workspace>/fpga/nscscc-team/run_vivado/project/loongson.xpr",
+  "part": "xc7a200tfbg676-2",
+  "simulator": "Vivado XSim 2023.2, routed functional netlist without SDF",
+  "case_ids": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    40,
+    46,
+    47
+  ],
+  "frames_per_case": 64,
+  "initial_external_resets": 1,
+  "cases_passed": 10,
+  "scores_bit_exact": 50,
+  "classes_match_integer_reference": true,
+  "cases": [
+    {
+      "sample": 1,
+      "case_id": 0,
+      "clocks_observed": 1055,
+      "predicted_class": 0
+    },
+    {
+      "sample": 2,
+      "case_id": 4,
+      "clocks_observed": 1055,
+      "predicted_class": 0
+    },
+    {
+      "sample": 3,
+      "case_id": 8,
+      "clocks_observed": 1055,
+      "predicted_class": 1
+    },
+    {
+      "sample": 4,
+      "case_id": 12,
+      "clocks_observed": 1055,
+      "predicted_class": 2
+    },
+    {
+      "sample": 5,
+      "case_id": 16,
+      "clocks_observed": 1055,
+      "predicted_class": 2
+    },
+    {
+      "sample": 6,
+      "case_id": 24,
+      "clocks_observed": 1055,
+      "predicted_class": 3
+    },
+    {
+      "sample": 7,
+      "case_id": 32,
+      "clocks_observed": 1055,
+      "predicted_class": 4
+    },
+    {
+      "sample": 8,
+      "case_id": 40,
+      "clocks_observed": 1055,
+      "predicted_class": 3
+    },
+    {
+      "sample": 9,
+      "case_id": 46,
+      "clocks_observed": 1055,
+      "predicted_class": 0
+    },
+    {
+      "sample": 10,
+      "case_id": 47,
+      "clocks_observed": 1055,
+      "predicted_class": 4
+    }
+  ],
+  "saif_duration_us": 106.14,
+  "cpu_held_in_reset_confirmed_by_saif": true,
+  "clock_periods_ns": {
+    "system": 10.0,
+    "cpu": 30.6,
+    "ddr_reference": 5.0
+  },
+  "soc_total_W": 1.422,
+  "soc_dynamic_W": 1.271,
+  "device_static_W": 0.151,
+  "confidence": "High",
+  "design_nets_matched": 80900,
+  "design_nets_total": 85267,
+  "design_nets_matched_percent_rounded": 95,
+  "power_warning_counts": {
+    "Power 33-395": 1,
+    "Power 33-334": 60,
+    "Power 33-330": 1,
+    "Power 33-332": 1
+  },
+  "board_power_measured": false,
+  "workload_scope": "Ten sequential pre-encoded SNN windows in the complete routed SoC; CPU held in reset, statistics frontend idle, no CPU firmware execution or DDR payload workload",
+  "limitations": "Functional SAIF without SDF or board-rail measurement; unmatched/unknown activity and hard-IP power remain tool-estimated; tool confidence is not an accuracy bound",
+  "activity_file": "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/loongson_active_10cases.saif",
+  "report": "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/reports/loongson_power_saif.rpt",
+  "simulation_log": "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/loongson_xsim_10cases.log",
+  "native_report": "<original_workspace>/fpga/nscscc-team/run_vivado/project/loongson.runs/impl_1/soc_top_power_routed.rpt",
+  "native_report_installed": true,
+  "sha256": {
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/loongson_active_10cases.saif": "0a322e37da1e73c365a922b9894e304d3e3fb783bcfa7ef71d59b71ae35d9af8",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/reports/loongson_power_saif.rpt": "16a7aeb387a7e8f2799c43baf47e0c527c9bcb6d6190a308c65d29202c91eb1e",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/loongson_xsim_10cases.log": "a7707498a641ceb6ed64134b6337efd719449f1711af794853b380ca28c77dcf",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/tb_loongson_power.sv": "0445e1cfddafdd776d863d01c831eafc0b0f345589713f0165f6783aa7d3997b",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/capture_saif.tcl": "f1be2e80a4008c8c2b6d96b6f30722dfef1a8adeeba5af194f25524cba7aad00",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/analyze_power.tcl": "1e639b887c249f6113bd9428fe9e8b7cf67bf0ce35207bf3f7389b9040a0551e",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/netlist/soc_post_route.v": "8dcf1d1c7104b066af46bde0f849d31cd0a386bc4dba681f2f660eb9104a3288",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/project/loongson.runs/impl_1/soc_top_routed.dcp": "f6e5a07c16150d9d76e7d71160f36d4709c8c28c9efe4ac81ab8942f10c10edd",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_00.codes.mem": "13ec7bcd1cef5d99e671b90fec96bcfd63e5b09815d3b3275ff13d9ba6d35aca",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_00.logits.mem": "912c97aaa42e60878736e16e56a9aa659cd2e3ff5ef9323b94137c62d2694a4d",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_04.codes.mem": "28a3f49e2be86c21c12a21942f0db10893a79b63afd559b4579ff5eefa8a22a8",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_04.logits.mem": "99b318a890096625c6b4abfe467bfef62ef9e9fe00188a276742a2410f5b1985",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_08.codes.mem": "3476315db8804ba35efc0602a4103d258cdea7b0cd2cd59a2972807da2f39593",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_08.logits.mem": "87c7c8058c6b6c63bb6462046d5974c75e2a41a4794cc9279ffb231d394597e6",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_12.codes.mem": "93ee949c637af9df309c8b1e09c1a0df0a4aa8a1ed73857991aa736774095fa2",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_12.logits.mem": "698882ef190a5da345c1ccabd3aed330c5d17efd9d9dac3272b00f9dea342e8e",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_16.codes.mem": "9987af6a5443c46db45be50fd391db078cbb7bfdc8f032d23e1854d6bce81721",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_16.logits.mem": "cc231605af3dcf7d02dd46bcfbb995e103734401de966f714dd30cb2e0071157",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_24.codes.mem": "39f75642382f2499a4dfeadfa052a9e1fca30de3575f845f4d351c0af894d447",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_24.logits.mem": "fcc5549dc18067b50d8906e97fd66d070e6cb667a5f7d4624eef96a9db30e86a",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_32.codes.mem": "6ec5066540948b5583e4ced815775cbe2e81bf6935f5a9e8ccf8de2341c9d98d",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_32.logits.mem": "27c73911edde664fb9562dad1271bd4356d4fe2f9a7bb537159d5db666749622",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_40.codes.mem": "d44db05bbd4f0ca6ecbd0ab4ba5b69f8f71c13356017413d7935410f83ec4dd8",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_40.logits.mem": "9342672afa5578999a76d2e10d6e67610efad143aadcb9513132fd09d9615f5c",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_46.codes.mem": "f8c8f1f4623562485e0c25ec4949a109d1f67deee95d56faacf0ffa6e94b0f55",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_46.logits.mem": "2963211d2ea4ac8c3b157354f7c1f1d376947e5980241d29cd90ae8bf8b97d28",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_47.codes.mem": "0f4755a92dbc8310c203578e9ab5c9241e27316fbe09a9b6151011b4157e6697",
+    "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors/case_47.logits.mem": "0431ea420e7a6d76e92c498a7b8dedb0f4458d54a0c05c06927bf33baff5ee46"
+  }
+}

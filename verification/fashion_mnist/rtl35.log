@@ -1,0 +1,179 @@
+MNIST35_CONFIG samples=35 period_ns=7.000 model=784-48-10 encoding=Poisson_T32 weights=int8 engine=Icarus_Verilog
+MNIST35_BEGIN image=1/35 official_index=96 label=0 seed=20263198
+MNIST35_PASS image=1/35 index=96 label=0 sw=0 rtl=0 seed=20263198 scores_exact=10/10 cycles=9919 expected_cycles=9919 latency_ns=69433.000 timing=PASS
+MNIST35_SW_SCORES image=1 values=9320,-19954,-10873,-12054,-22956,-21075,-2157,-24283,-19070,-37100
+MNIST35_RTL_SCORES image=1 values=9320,-19954,-10873,-12054,-22956,-21075,-2157,-24283,-19070,-37100
+PASS_EXT case=0 cycles=9919 start_cycles=9920 load=784 encoder=8735 rejects=100 snn_active=4238 overlap=3850 first_interval=0 done_interval=0 class=0
+MNIST35_BEGIN image=2/35 official_index=1858 label=0 seed=20264960
+MNIST35_PASS image=2/35 index=1858 label=0 sw=0 rtl=0 seed=20264960 scores_exact=10/10 cycles=9910 expected_cycles=9910 latency_ns=69370.000 timing=PASS
+MNIST35_SW_SCORES image=2 values=8237,-22947,-10712,-16844,-22147,-39923,-3834,-28710,-21575,-36173
+MNIST35_RTL_SCORES image=2 values=8237,-22947,-10712,-16844,-22147,-39923,-3834,-28710,-21575,-36173
+PASS_EXT case=1 cycles=9910 start_cycles=9911 load=784 encoder=8726 rejects=91 snn_active=4238 overlap=3850 first_interval=9921 done_interval=9912 class=0
+MNIST35_BEGIN image=3/35 official_index=5966 label=0 seed=20269068
+MNIST35_PASS image=3/35 index=5966 label=0 sw=6 rtl=6 seed=20269068 scores_exact=10/10 cycles=9909 expected_cycles=9909 latency_ns=69363.000 timing=PASS
+MNIST35_SW_SCORES image=3 values=-12966,-25409,-8983,-7270,-4901,-42682,-4123,-30965,-22459,-25087
+MNIST35_RTL_SCORES image=3 values=-12966,-25409,-8983,-7270,-4901,-42682,-4123,-30965,-22459,-25087
+PASS_EXT case=2 cycles=9909 start_cycles=9910 load=784 encoder=8725 rejects=90 snn_active=4238 overlap=3850 first_interval=9912 done_interval=9911 class=6
+MNIST35_BEGIN image=4/35 official_index=7532 label=1 seed=20270634
+MNIST35_PASS image=4/35 index=7532 label=1 sw=1 rtl=1 seed=20270634 scores_exact=10/10 cycles=9906 expected_cycles=9906 latency_ns=69342.000 timing=PASS
+MNIST35_SW_SCORES image=4 values=-10880,31708,-6741,-4308,-12240,-32281,-23725,-29323,-28369,-27058
+MNIST35_RTL_SCORES image=4 values=-10880,31708,-6741,-4308,-12240,-32281,-23725,-29323,-28369,-27058
+PASS_EXT case=3 cycles=9906 start_cycles=9907 load=784 encoder=8722 rejects=87 snn_active=4238 overlap=3850 first_interval=9911 done_interval=9908 class=1
+MNIST35_BEGIN image=5/35 official_index=2330 label=1 seed=20265432
+MNIST35_PASS image=5/35 index=2330 label=1 sw=1 rtl=1 seed=20265432 scores_exact=10/10 cycles=9935 expected_cycles=9935 latency_ns=69545.000 timing=PASS
+MNIST35_SW_SCORES image=5 values=-6856,27007,-6450,-8274,-6616,-39822,-19458,-24929,-24261,-33924
+MNIST35_RTL_SCORES image=5 values=-6856,27007,-6450,-8274,-6616,-39822,-19458,-24929,-24261,-33924
+PASS_EXT case=4 cycles=9935 start_cycles=9936 load=784 encoder=8751 rejects=116 snn_active=4238 overlap=3850 first_interval=9908 done_interval=9937 class=1
+MNIST35_BEGIN image=6/35 official_index=1507 label=1 seed=20264609
+MNIST35_PASS image=6/35 index=1507 label=1 sw=1 rtl=1 seed=20264609 scores_exact=10/10 cycles=9906 expected_cycles=9906 latency_ns=69342.000 timing=PASS
+MNIST35_SW_SCORES image=6 values=-9969,30392,-4687,-1463,-10702,-32402,-22982,-28174,-26359,-25639
+MNIST35_RTL_SCORES image=6 values=-9969,30392,-4687,-1463,-10702,-32402,-22982,-28174,-26359,-25639
+PASS_EXT case=5 cycles=9906 start_cycles=9907 load=784 encoder=8722 rejects=87 snn_active=4238 overlap=3850 first_interval=9937 done_interval=9908 class=1
+MNIST35_BEGIN image=7/35 official_index=8280 label=2 seed=20271382
+MNIST35_PASS image=7/35 index=8280 label=2 sw=2 rtl=2 seed=20271382 scores_exact=10/10 cycles=9914 expected_cycles=9914 latency_ns=69398.000 timing=PASS
+MNIST35_SW_SCORES image=7 values=-14564,-21430,7625,-20114,4594,-30041,-3262,-34372,-15396,-26617
+MNIST35_RTL_SCORES image=7 values=-14564,-21430,7625,-20114,4594,-30041,-3262,-34372,-15396,-26617
+PASS_EXT case=6 cycles=9914 start_cycles=9915 load=784 encoder=8730 rejects=95 snn_active=4238 overlap=3850 first_interval=9908 done_interval=9916 class=2
+MNIST35_BEGIN image=8/35 official_index=3980 label=2 seed=20267082
+MNIST35_PASS image=8/35 index=3980 label=2 sw=2 rtl=2 seed=20267082 scores_exact=10/10 cycles=9939 expected_cycles=9939 latency_ns=69573.000 timing=PASS
+MNIST35_SW_SCORES image=8 values=-12899,-17139,12194,-21730,-10778,-40532,-8789,-31772,-27903,-28491
+MNIST35_RTL_SCORES image=8 values=-12899,-17139,12194,-21730,-10778,-40532,-8789,-31772,-27903,-28491
+PASS_EXT case=7 cycles=9939 start_cycles=9940 load=784 encoder=8755 rejects=120 snn_active=4238 overlap=3850 first_interval=9916 done_interval=9941 class=2
+MNIST35_BEGIN image=9/35 official_index=4074 label=2 seed=20267176
+MNIST35_PASS image=9/35 index=4074 label=2 sw=2 rtl=2 seed=20267176 scores_exact=10/10 cycles=9921 expected_cycles=9921 latency_ns=69447.000 timing=PASS
+MNIST35_SW_SCORES image=9 values=-8120,-13072,7257,-6633,-10608,-18971,-2752,-31628,-25269,-25845
+MNIST35_RTL_SCORES image=9 values=-8120,-13072,7257,-6633,-10608,-18971,-2752,-31628,-25269,-25845
+PASS_EXT case=8 cycles=9921 start_cycles=9922 load=784 encoder=8737 rejects=102 snn_active=4238 overlap=3850 first_interval=9941 done_interval=9923 class=2
+MNIST35_BEGIN image=10/35 official_index=3138 label=3 seed=20266240
+MNIST35_PASS image=10/35 index=3138 label=3 sw=3 rtl=3 seed=20266240 scores_exact=10/10 cycles=9912 expected_cycles=9912 latency_ns=69384.000 timing=PASS
+MNIST35_SW_SCORES image=10 values=-5908,-10862,-8553,6774,-8911,-11193,-7958,-4530,12,-20570
+MNIST35_RTL_SCORES image=10 values=-5908,-10862,-8553,6774,-8911,-11193,-7958,-4530,12,-20570
+PASS_EXT case=9 cycles=9912 start_cycles=9913 load=784 encoder=8728 rejects=93 snn_active=4238 overlap=3850 first_interval=9923 done_interval=9914 class=3
+MNIST35_BEGIN image=11/35 official_index=5207 label=3 seed=20268309
+MNIST35_PASS image=11/35 index=5207 label=3 sw=3 rtl=3 seed=20268309 scores_exact=10/10 cycles=9912 expected_cycles=9912 latency_ns=69384.000 timing=PASS
+MNIST35_SW_SCORES image=11 values=1378,-1438,-11008,9734,-8678,-38075,-11397,-22144,-13440,-23933
+MNIST35_RTL_SCORES image=11 values=1378,-1438,-11008,9734,-8678,-38075,-11397,-22144,-13440,-23933
+PASS_EXT case=10 cycles=9912 start_cycles=9913 load=784 encoder=8728 rejects=93 snn_active=4238 overlap=3850 first_interval=9914 done_interval=9914 class=3
+MNIST35_BEGIN image=12/35 official_index=5206 label=3 seed=20268308
+MNIST35_PASS image=12/35 index=5206 label=3 sw=3 rtl=3 seed=20268308 scores_exact=10/10 cycles=9935 expected_cycles=9935 latency_ns=69545.000 timing=PASS
+MNIST35_SW_SCORES image=12 values=-1602,-9317,-14486,6160,-11359,-30047,-5350,-22954,-17132,-27650
+MNIST35_RTL_SCORES image=12 values=-1602,-9317,-14486,6160,-11359,-30047,-5350,-22954,-17132,-27650
+PASS_EXT case=11 cycles=9935 start_cycles=9936 load=784 encoder=8751 rejects=116 snn_active=4238 overlap=3850 first_interval=9914 done_interval=9937 class=3
+MNIST35_BEGIN image=13/35 official_index=2731 label=4 seed=20265833
+MNIST35_PASS image=13/35 index=2731 label=4 sw=4 rtl=4 seed=20265833 scores_exact=10/10 cycles=9903 expected_cycles=9903 latency_ns=69321.000 timing=PASS
+MNIST35_SW_SCORES image=13 values=-14254,-17627,-4739,-11125,12327,-33303,-6106,-34260,-14793,-36194
+MNIST35_RTL_SCORES image=13 values=-14254,-17627,-4739,-11125,12327,-33303,-6106,-34260,-14793,-36194
+PASS_EXT case=12 cycles=9903 start_cycles=9904 load=784 encoder=8719 rejects=84 snn_active=4238 overlap=3850 first_interval=9937 done_interval=9905 class=4
+MNIST35_BEGIN image=14/35 official_index=3182 label=4 seed=20266284
+MNIST35_PASS image=14/35 index=3182 label=4 sw=4 rtl=4 seed=20266284 scores_exact=10/10 cycles=9916 expected_cycles=9916 latency_ns=69412.000 timing=PASS
+MNIST35_SW_SCORES image=14 values=-17897,-27232,-5516,-23718,11954,-18044,435,-30683,-14777,-21130
+MNIST35_RTL_SCORES image=14 values=-17897,-27232,-5516,-23718,11954,-18044,435,-30683,-14777,-21130
+PASS_EXT case=13 cycles=9916 start_cycles=9917 load=784 encoder=8732 rejects=97 snn_active=4238 overlap=3850 first_interval=9905 done_interval=9918 class=4
+MNIST35_BEGIN image=15/35 official_index=3479 label=4 seed=20266581
+MNIST35_PASS image=15/35 index=3479 label=4 sw=2 rtl=2 seed=20266581 scores_exact=10/10 cycles=9932 expected_cycles=9932 latency_ns=69524.000 timing=PASS
+MNIST35_SW_SCORES image=15 values=-14552,-27683,916,-19424,-5139,-29494,-20,-32023,-11211,-29116
+MNIST35_RTL_SCORES image=15 values=-14552,-27683,916,-19424,-5139,-29494,-20,-32023,-11211,-29116
+PASS_EXT case=14 cycles=9932 start_cycles=9933 load=784 encoder=8748 rejects=113 snn_active=4238 overlap=3850 first_interval=9918 done_interval=9934 class=2
+MNIST35_BEGIN image=16/35 official_index=2228 label=4 seed=20265330
+MNIST35_PASS image=16/35 index=2228 label=4 sw=4 rtl=4 seed=20265330 scores_exact=10/10 cycles=9908 expected_cycles=9908 latency_ns=69356.000 timing=PASS
+MNIST35_SW_SCORES image=16 values=-14096,-17158,-7450,-5648,9146,-26259,-4419,-29415,-14869,-28710
+MNIST35_RTL_SCORES image=16 values=-14096,-17158,-7450,-5648,9146,-26259,-4419,-29415,-14869,-28710
+PASS_EXT case=15 cycles=9908 start_cycles=9909 load=784 encoder=8724 rejects=89 snn_active=4238 overlap=3850 first_interval=9934 done_interval=9910 class=4
+MNIST35_BEGIN image=17/35 official_index=8155 label=5 seed=20271257
+MNIST35_PASS image=17/35 index=8155 label=5 sw=5 rtl=5 seed=20271257 scores_exact=10/10 cycles=9903 expected_cycles=9903 latency_ns=69321.000 timing=PASS
+MNIST35_SW_SCORES image=17 values=-24119,-22447,-21233,-17760,-15900,14555,-16054,-6323,-10995,-13504
+MNIST35_RTL_SCORES image=17 values=-24119,-22447,-21233,-17760,-15900,14555,-16054,-6323,-10995,-13504
+PASS_EXT case=16 cycles=9903 start_cycles=9904 load=784 encoder=8719 rejects=84 snn_active=4238 overlap=3850 first_interval=9910 done_interval=9905 class=5
+MNIST35_BEGIN image=18/35 official_index=6278 label=5 seed=20269380
+MNIST35_PASS image=18/35 index=6278 label=5 sw=5 rtl=5 seed=20269380 scores_exact=10/10 cycles=9919 expected_cycles=9919 latency_ns=69433.000 timing=PASS
+MNIST35_SW_SCORES image=18 values=-22147,-17966,-13549,-17316,-20737,17043,-18570,-167,-14448,-17098
+MNIST35_RTL_SCORES image=18 values=-22147,-17966,-13549,-17316,-20737,17043,-18570,-167,-14448,-17098
+PASS_EXT case=17 cycles=9919 start_cycles=9920 load=784 encoder=8735 rejects=100 snn_active=4238 overlap=3850 first_interval=9905 done_interval=9921 class=5
+MNIST35_BEGIN image=19/35 official_index=5413 label=5 seed=20268515
+MNIST35_PASS image=19/35 index=5413 label=5 sw=5 rtl=5 seed=20268515 scores_exact=10/10 cycles=9926 expected_cycles=9926 latency_ns=69482.000 timing=PASS
+MNIST35_SW_SCORES image=19 values=-11772,-17852,-10879,-16454,-18466,15050,-10411,-2768,-7990,-28852
+MNIST35_RTL_SCORES image=19 values=-11772,-17852,-10879,-16454,-18466,15050,-10411,-2768,-7990,-28852
+PASS_EXT case=18 cycles=9926 start_cycles=9927 load=784 encoder=8742 rejects=107 snn_active=4238 overlap=3850 first_interval=9921 done_interval=9928 class=5
+MNIST35_BEGIN image=20/35 official_index=8138 label=5 seed=20271240
+MNIST35_PASS image=20/35 index=8138 label=5 sw=5 rtl=5 seed=20271240 scores_exact=10/10 cycles=9926 expected_cycles=9926 latency_ns=69482.000 timing=PASS
+MNIST35_SW_SCORES image=20 values=-23157,-23086,-19160,-27318,-21869,19904,-13528,-9134,-19283,-12668
+MNIST35_RTL_SCORES image=20 values=-23157,-23086,-19160,-27318,-21869,19904,-13528,-9134,-19283,-12668
+PASS_EXT case=19 cycles=9926 start_cycles=9927 load=784 encoder=8742 rejects=107 snn_active=4238 overlap=3850 first_interval=9928 done_interval=9928 class=5
+MNIST35_BEGIN image=21/35 official_index=2647 label=6 seed=20265749
+MNIST35_PASS image=21/35 index=2647 label=6 sw=6 rtl=6 seed=20265749 scores_exact=10/10 cycles=9914 expected_cycles=9914 latency_ns=69398.000 timing=PASS
+MNIST35_SW_SCORES image=21 values=-20171,-27857,-4633,-18057,-2851,-24756,14072,-39018,-18455,-27479
+MNIST35_RTL_SCORES image=21 values=-20171,-27857,-4633,-18057,-2851,-24756,14072,-39018,-18455,-27479
+PASS_EXT case=20 cycles=9914 start_cycles=9915 load=784 encoder=8730 rejects=95 snn_active=4238 overlap=3850 first_interval=9928 done_interval=9916 class=6
+MNIST35_BEGIN image=22/35 official_index=282 label=6 seed=20263384
+MNIST35_PASS image=22/35 index=282 label=6 sw=6 rtl=6 seed=20263384 scores_exact=10/10 cycles=9926 expected_cycles=9926 latency_ns=69482.000 timing=PASS
+MNIST35_SW_SCORES image=22 values=-18233,-23010,2338,-14248,-9266,-30963,7036,-35591,-20215,-29460
+MNIST35_RTL_SCORES image=22 values=-18233,-23010,2338,-14248,-9266,-30963,7036,-35591,-20215,-29460
+PASS_EXT case=21 cycles=9926 start_cycles=9927 load=784 encoder=8742 rejects=107 snn_active=4238 overlap=3850 first_interval=9916 done_interval=9928 class=6
+MNIST35_BEGIN image=23/35 official_index=8658 label=6 seed=20271760
+MNIST35_PASS image=23/35 index=8658 label=6 sw=2 rtl=2 seed=20271760 scores_exact=10/10 cycles=9937 expected_cycles=9937 latency_ns=69559.000 timing=PASS
+MNIST35_SW_SCORES image=23 values=-6497,-22289,-5392,-8431,-8964,-28026,-6146,-24459,-6772,-36723
+MNIST35_RTL_SCORES image=23 values=-6497,-22289,-5392,-8431,-8964,-28026,-6146,-24459,-6772,-36723
+PASS_EXT case=22 cycles=9937 start_cycles=9938 load=784 encoder=8753 rejects=118 snn_active=4238 overlap=3850 first_interval=9928 done_interval=9939 class=2
+MNIST35_BEGIN image=24/35 official_index=112 label=7 seed=20263214
+MNIST35_PASS image=24/35 index=112 label=7 sw=7 rtl=7 seed=20263214 scores_exact=10/10 cycles=9919 expected_cycles=9919 latency_ns=69433.000 timing=PASS
+MNIST35_SW_SCORES image=24 values=-23681,-21688,-18359,-18810,-18408,-4199,-21702,18133,-12841,-15613
+MNIST35_RTL_SCORES image=24 values=-23681,-21688,-18359,-18810,-18408,-4199,-21702,18133,-12841,-15613
+PASS_EXT case=23 cycles=9919 start_cycles=9920 load=784 encoder=8735 rejects=100 snn_active=4238 overlap=3850 first_interval=9939 done_interval=9921 class=7
+MNIST35_BEGIN image=25/35 official_index=6385 label=7 seed=20269487
+MNIST35_PASS image=25/35 index=6385 label=7 sw=7 rtl=7 seed=20269487 scores_exact=10/10 cycles=9923 expected_cycles=9923 latency_ns=69461.000 timing=PASS
+MNIST35_SW_SCORES image=25 values=-20370,-14891,-23353,-26351,-22199,-13588,-23777,19044,-8440,-8195
+MNIST35_RTL_SCORES image=25 values=-20370,-14891,-23353,-26351,-22199,-13588,-23777,19044,-8440,-8195
+PASS_EXT case=24 cycles=9923 start_cycles=9924 load=784 encoder=8739 rejects=104 snn_active=4238 overlap=3850 first_interval=9921 done_interval=9925 class=7
+MNIST35_BEGIN image=26/35 official_index=4357 label=7 seed=20267459
+MNIST35_PASS image=26/35 index=4357 label=7 sw=7 rtl=7 seed=20267459 scores_exact=10/10 cycles=9914 expected_cycles=9914 latency_ns=69398.000 timing=PASS
+MNIST35_SW_SCORES image=26 values=-25285,-20498,-22933,-25049,-22231,-2644,-24767,11750,-12807,-6470
+MNIST35_RTL_SCORES image=26 values=-25285,-20498,-22933,-25049,-22231,-2644,-24767,11750,-12807,-6470
+PASS_EXT case=25 cycles=9914 start_cycles=9915 load=784 encoder=8730 rejects=95 snn_active=4238 overlap=3850 first_interval=9925 done_interval=9916 class=7
+MNIST35_BEGIN image=27/35 official_index=7083 label=7 seed=20270185
+MNIST35_PASS image=27/35 index=7083 label=7 sw=7 rtl=7 seed=20270185 scores_exact=10/10 cycles=9912 expected_cycles=9912 latency_ns=69384.000 timing=PASS
+MNIST35_SW_SCORES image=27 values=-22523,-17591,-20918,-25202,-20151,-3305,-23335,16467,-16939,-9666
+MNIST35_RTL_SCORES image=27 values=-22523,-17591,-20918,-25202,-20151,-3305,-23335,16467,-16939,-9666
+PASS_EXT case=26 cycles=9912 start_cycles=9913 load=784 encoder=8728 rejects=93 snn_active=4238 overlap=3850 first_interval=9916 done_interval=9914 class=7
+MNIST35_BEGIN image=28/35 official_index=7619 label=8 seed=20270721
+MNIST35_PASS image=28/35 index=7619 label=8 sw=8 rtl=8 seed=20270721 scores_exact=10/10 cycles=9909 expected_cycles=9909 latency_ns=69363.000 timing=PASS
+MNIST35_SW_SCORES image=28 values=-18209,-26512,-6572,-2310,-6479,-13846,-14017,-18520,20748,-29150
+MNIST35_RTL_SCORES image=28 values=-18209,-26512,-6572,-2310,-6479,-13846,-14017,-18520,20748,-29150
+PASS_EXT case=27 cycles=9909 start_cycles=9910 load=784 encoder=8725 rejects=90 snn_active=4238 overlap=3850 first_interval=9914 done_interval=9911 class=8
+MNIST35_BEGIN image=29/35 official_index=1171 label=8 seed=20264273
+MNIST35_PASS image=29/35 index=1171 label=8 sw=8 rtl=8 seed=20264273 scores_exact=10/10 cycles=9931 expected_cycles=9931 latency_ns=69517.000 timing=PASS
+MNIST35_SW_SCORES image=29 values=-11684,-27051,-14246,-25566,-17780,-21624,-6581,-24756,15541,-31200
+MNIST35_RTL_SCORES image=29 values=-11684,-27051,-14246,-25566,-17780,-21624,-6581,-24756,15541,-31200
+PASS_EXT case=28 cycles=9931 start_cycles=9932 load=784 encoder=8747 rejects=112 snn_active=4238 overlap=3850 first_interval=9911 done_interval=9933 class=8
+MNIST35_BEGIN image=30/35 official_index=3817 label=8 seed=20266919
+MNIST35_PASS image=30/35 index=3817 label=8 sw=8 rtl=8 seed=20266919 scores_exact=10/10 cycles=9922 expected_cycles=9922 latency_ns=69454.000 timing=PASS
+MNIST35_SW_SCORES image=30 values=-7719,-23732,-10459,-4380,-10961,-8955,-5054,-17343,12335,-29479
+MNIST35_RTL_SCORES image=30 values=-7719,-23732,-10459,-4380,-10961,-8955,-5054,-17343,12335,-29479
+PASS_EXT case=29 cycles=9922 start_cycles=9923 load=784 encoder=8738 rejects=103 snn_active=4238 overlap=3850 first_interval=9933 done_interval=9924 class=8
+MNIST35_BEGIN image=31/35 official_index=4900 label=8 seed=20268002
+MNIST35_PASS image=31/35 index=4900 label=8 sw=8 rtl=8 seed=20268002 scores_exact=10/10 cycles=9947 expected_cycles=9947 latency_ns=69629.000 timing=PASS
+MNIST35_SW_SCORES image=31 values=-15118,-29280,-13748,-25695,-17085,-19078,-10404,-25227,22722,-16196
+MNIST35_RTL_SCORES image=31 values=-15118,-29280,-13748,-25695,-17085,-19078,-10404,-25227,22722,-16196
+PASS_EXT case=30 cycles=9947 start_cycles=9948 load=784 encoder=8763 rejects=128 snn_active=4238 overlap=3850 first_interval=9924 done_interval=9949 class=8
+MNIST35_BEGIN image=32/35 official_index=8557 label=9 seed=20271659
+MNIST35_PASS image=32/35 index=8557 label=9 sw=5 rtl=5 seed=20271659 scores_exact=10/10 cycles=9905 expected_cycles=9905 latency_ns=69335.000 timing=PASS
+MNIST35_SW_SCORES image=32 values=-14973,-23772,-17896,-26747,-17962,12906,-16501,-11841,-18221,4173
+MNIST35_RTL_SCORES image=32 values=-14973,-23772,-17896,-26747,-17962,12906,-16501,-11841,-18221,4173
+PASS_EXT case=31 cycles=9905 start_cycles=9906 load=784 encoder=8721 rejects=86 snn_active=4238 overlap=3850 first_interval=9949 done_interval=9907 class=5
+MNIST35_BEGIN image=33/35 official_index=4743 label=9 seed=20267845
+MNIST35_PASS image=33/35 index=4743 label=9 sw=5 rtl=5 seed=20267845 scores_exact=10/10 cycles=9917 expected_cycles=9917 latency_ns=69419.000 timing=PASS
+MNIST35_SW_SCORES image=33 values=-21092,-13427,-14719,-11045,-18076,-1037,-13030,-15786,-9648,-7811
+MNIST35_RTL_SCORES image=33 values=-21092,-13427,-14719,-11045,-18076,-1037,-13030,-15786,-9648,-7811
+PASS_EXT case=32 cycles=9917 start_cycles=9918 load=784 encoder=8733 rejects=98 snn_active=4238 overlap=3850 first_interval=9907 done_interval=9919 class=5
+MNIST35_BEGIN image=34/35 official_index=7316 label=9 seed=20270418
+MNIST35_PASS image=34/35 index=7316 label=9 sw=9 rtl=9 seed=20270418 scores_exact=10/10 cycles=9932 expected_cycles=9932 latency_ns=69524.000 timing=PASS
+MNIST35_SW_SCORES image=34 values=-17430,-24765,-21600,-26043,-22265,-10637,-19824,1288,-18045,18413
+MNIST35_RTL_SCORES image=34 values=-17430,-24765,-21600,-26043,-22265,-10637,-19824,1288,-18045,18413
+PASS_EXT case=33 cycles=9932 start_cycles=9933 load=784 encoder=8748 rejects=113 snn_active=4238 overlap=3850 first_interval=9919 done_interval=9934 class=9
+MNIST35_BEGIN image=35/35 official_index=2316 label=9 seed=20265418
+MNIST35_PASS image=35/35 index=2316 label=9 sw=9 rtl=9 seed=20265418 scores_exact=10/10 cycles=9927 expected_cycles=9927 latency_ns=69489.000 timing=PASS
+MNIST35_SW_SCORES image=35 values=-28572,-20522,-29408,-24106,-24348,-12267,-26621,6559,-15315,8878
+MNIST35_RTL_SCORES image=35 values=-28572,-20522,-29408,-24106,-24348,-12267,-26621,6559,-15315,8878
+PASS_EXT case=34 cycles=9927 start_cycles=9928 load=784 encoder=8743 rejects=108 snn_active=4238 overlap=3850 first_interval=9934 done_interval=9929 class=9
+PASS_EXT_ALL samples=35 events=905520 hidden=53760 output_values=11200 stalls=0 reset_abort=1 busy_start=1
+MNIST35_ALL_PASS images=35 score_values=350 score_mismatches=0 class_mismatches=0 timing_mismatches=0 period_ns=7.000
+sim/tb_mnist_extended.sv:234: $finish called at 2442440000 (1ps)

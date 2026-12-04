@@ -1,0 +1,38 @@
+{
+  "compile_command": [
+    "<local_tools>/bin/iverilog.exe",
+    "-g2012",
+    "-I",
+    "<original_workspace>/SNN_optimize/MNIST/rtl",
+    "-I",
+    "<original_workspace>/SNN_optimize/MNIST/sim/fresh35_vectors",
+    "-s",
+    "tb_mnist_extended",
+    "-s",
+    "glbl",
+    "-Ptb_mnist_extended.CLOCK_PERIOD_NS=7.0",
+    "-o",
+    "<original_workspace>/SNN_optimize/MNIST/build/mnist_fresh35.vvp",
+    "<original_workspace>/SNN_optimize/MNIST/rtl/mnist_image_top.sv",
+    "<original_workspace>/SNN_optimize/MNIST/rtl/mnist_output.sv",
+    "<original_workspace>/SNN_optimize/MNIST/rtl/mnist_output_lif.sv",
+    "<original_workspace>/SNN_optimize/MNIST/rtl/mnist_poisson_encoder.sv",
+    "<original_workspace>/SNN_optimize/MNIST/rtl/mnist_snn_top.sv",
+    "<original_workspace>/SNN_optimize/MNIST/rtl/mnist_tile_pe.sv",
+    "<original_workspace>/SNN_optimize/MNIST/rtl/snn_input_dsp.sv",
+    "<original_workspace>/SNN_optimize/MNIST/rtl/snn_lif_one.sv",
+    "<original_workspace>/SNN_optimize/MNIST/sim/tb_mnist_extended.sv",
+    "<local_tools>/Vivado/2023.2/data/verilog/src/unisims/DSP48E1.v",
+    "<local_tools>/Vivado/2023.2/data/verilog/src/glbl.v"
+  ],
+  "simulation_command": [
+    "<local_tools>/bin/vvp.exe",
+    "-n",
+    "<original_workspace>/SNN_optimize/MNIST/build/mnist_fresh35.vvp",
+    "+SAMPLES=35",
+    "+OFFSET=0",
+    "+STALLS=0"
+  ],
+  "wall_seconds": 350.69803200000024,
+  "raw_log": "<original_workspace>/SNN_optimize/MNIST/reports/fresh35_20261104/iverilog_35_images.log"
+}

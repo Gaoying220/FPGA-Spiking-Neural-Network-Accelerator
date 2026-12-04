@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "created_local": "2026-11-05T23:26:35.298891+08:00",
+  "configuration": "3 flows x 5 DSP rows x 3 time columns; FOUR12; 36 inputs/tile",
+  "equation": "lane = PCIN + event_a*weight_a + event_b*weight_b",
+  "dsp_count": 45,
+  "int8_input_weight_range": [
+    -84,
+    72
+  ],
+  "lane12_signed_range": [
+    -2048,
+    2047
+  ],
+  "cascade_rows": [
+    {
+      "dsp_row": 0,
+      "weights_per_lane_so_far": 2,
+      "all_binary_mask_bounds": [
+        -99,
+        69
+      ]
+    },
+    {
+      "dsp_row": 1,
+      "weights_per_lane_so_far": 4,
+      "all_binary_mask_bounds": [
+        -139,
+        109
+      ]
+    },
+    {
+      "dsp_row": 2,
+      "weights_per_lane_so_far": 6,
+      "all_binary_mask_bounds": [
+        -144,
+        157
+      ]
+    },
+    {
+      "dsp_row": 3,
+      "weights_per_lane_so_far": 8,
+      "all_binary_mask_bounds": [
+        -243,
+        197
+      ]
+    },
+    {
+      "dsp_row": 4,
+      "weights_per_lane_so_far": 9,
+      "all_binary_mask_bounds": [
+        -244,
+        202
+      ]
+    }
+  ],
+  "proved_lane12_bounds": [
+    -244,
+    202
+  ],
+  "max_weights_per_lane": 9,
+  "generic_signed_int8_lane_bounds": [
+    -1152,
+    1143
+  ],
+  "tile13_bounds": [
+    -780,
+    706
+  ],
+  "all_tile_prefix13_bounds": [
+    -3207,
+    3205
+  ],
+  "rom_audit": {
+    "input_weights_checked": 37632,
+    "padding_bytes_checked": 23808,
+    "output_lut_class_entries_checked": 1920,
+    "biases_thresholds_exact": true,
+    "all_binary_mask_prefix_bounds": [
+      -3207,
+      3205
+    ],
+    "bounds": {
+      "weight_bits": 8,
+      "input_weight_range": [
+        -84,
+        72
+      ],
+      "output_weight_range": [
+        -127,
+        127
+      ],
+      "proved_tile_lane12_bounds": [
+        [
+          -244,
+          182
+        ],
+        [
+          -219,
+          157
+        ],
+        [
+          -184,
+          170
+        ],
+        [
+          -165,
+          202
+        ]
+      ],
+      "proved_full_hidden_U13_bounds": [
+        -3201,
+        3249
+      ],
+      "proved_output_U16_bounds": [
+        -2515,
+        2433
+      ],
+      "scope": "All possible binary input masks, including repeated Poisson spikes; not just observed samples"
+    }
+  },
+  "checkpoint_sha256": "3f399a14a1b0e11ed3e6ab4fe10a2959ee85a33a4b5785a0353798f9de9390a9",
+  "scope": "Analytic bounds for every binary event mask, every cascade prefix and tile prefix; not sample-only statistics",
+  "same_rom_bytes_as_baseline": true
+}

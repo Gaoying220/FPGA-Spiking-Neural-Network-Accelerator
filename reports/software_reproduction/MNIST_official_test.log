@@ -1,0 +1,46 @@
+MNIST OFFICIAL_TEST_START samples=10000 checkpoint=<original_workspace>/software/python/MNIST/results/poisson_t32_h48_seed20261102/best_int8.pt
+checkpoint_sha256=3f399a14a1b0e11ed3e6ab4fe10a2959ee85a33a4b5785a0353798f9de9390a9
+encoding=xorshift32 hardware-matched INT8 T=32 seed=20263102+official_test_index
+MNIST: encoding 10000 test images
+MNIST OFFICIAL_TEST_PROGRESS images=256/10000 correct=254 accuracy=99.2188% class_scores_exact=2560/2560
+MNIST OFFICIAL_TEST_PROGRESS images=512/10000 correct=501 accuracy=97.8516% class_scores_exact=5120/5120
+MNIST OFFICIAL_TEST_PROGRESS images=768/10000 correct=749 accuracy=97.5260% class_scores_exact=7680/7680
+MNIST OFFICIAL_TEST_PROGRESS images=1024/10000 correct=998 accuracy=97.4609% class_scores_exact=10240/10240
+MNIST OFFICIAL_TEST_PROGRESS images=1280/10000 correct=1241 accuracy=96.9531% class_scores_exact=12800/12800
+MNIST OFFICIAL_TEST_PROGRESS images=1536/10000 correct=1484 accuracy=96.6146% class_scores_exact=15360/15360
+MNIST OFFICIAL_TEST_PROGRESS images=1792/10000 correct=1729 accuracy=96.4844% class_scores_exact=17920/17920
+MNIST OFFICIAL_TEST_PROGRESS images=2048/10000 correct=1974 accuracy=96.3867% class_scores_exact=20480/20480
+MNIST OFFICIAL_TEST_PROGRESS images=2304/10000 correct=2213 accuracy=96.0503% class_scores_exact=23040/23040
+MNIST OFFICIAL_TEST_PROGRESS images=2560/10000 correct=2459 accuracy=96.0547% class_scores_exact=25600/25600
+MNIST OFFICIAL_TEST_PROGRESS images=2816/10000 correct=2702 accuracy=95.9517% class_scores_exact=28160/28160
+MNIST OFFICIAL_TEST_PROGRESS images=3072/10000 correct=2946 accuracy=95.8984% class_scores_exact=30720/30720
+MNIST OFFICIAL_TEST_PROGRESS images=3328/10000 correct=3196 accuracy=96.0337% class_scores_exact=33280/33280
+MNIST OFFICIAL_TEST_PROGRESS images=3584/10000 correct=3443 accuracy=96.0658% class_scores_exact=35840/35840
+MNIST OFFICIAL_TEST_PROGRESS images=3840/10000 correct=3685 accuracy=95.9635% class_scores_exact=38400/38400
+MNIST OFFICIAL_TEST_PROGRESS images=4096/10000 correct=3926 accuracy=95.8496% class_scores_exact=40960/40960
+MNIST OFFICIAL_TEST_PROGRESS images=4352/10000 correct=4171 accuracy=95.8410% class_scores_exact=43520/43520
+MNIST OFFICIAL_TEST_PROGRESS images=4608/10000 correct=4414 accuracy=95.7899% class_scores_exact=46080/46080
+MNIST OFFICIAL_TEST_PROGRESS images=4864/10000 correct=4660 accuracy=95.8059% class_scores_exact=48640/48640
+MNIST OFFICIAL_TEST_PROGRESS images=5120/10000 correct=4908 accuracy=95.8594% class_scores_exact=51200/51200
+MNIST OFFICIAL_TEST_PROGRESS images=5376/10000 correct=5161 accuracy=96.0007% class_scores_exact=53760/53760
+MNIST OFFICIAL_TEST_PROGRESS images=5632/10000 correct=5415 accuracy=96.1470% class_scores_exact=56320/56320
+MNIST OFFICIAL_TEST_PROGRESS images=5888/10000 correct=5663 accuracy=96.1787% class_scores_exact=58880/58880
+MNIST OFFICIAL_TEST_PROGRESS images=6144/10000 correct=5906 accuracy=96.1263% class_scores_exact=61440/61440
+MNIST OFFICIAL_TEST_PROGRESS images=6400/10000 correct=6159 accuracy=96.2344% class_scores_exact=64000/64000
+MNIST OFFICIAL_TEST_PROGRESS images=6656/10000 correct=6405 accuracy=96.2290% class_scores_exact=66560/66560
+MNIST OFFICIAL_TEST_PROGRESS images=6912/10000 correct=6658 accuracy=96.3252% class_scores_exact=69120/69120
+MNIST OFFICIAL_TEST_PROGRESS images=7168/10000 correct=6912 accuracy=96.4286% class_scores_exact=71680/71680
+MNIST OFFICIAL_TEST_PROGRESS images=7424/10000 correct=7167 accuracy=96.5383% class_scores_exact=74240/74240
+MNIST OFFICIAL_TEST_PROGRESS images=7680/10000 correct=7421 accuracy=96.6276% class_scores_exact=76800/76800
+MNIST OFFICIAL_TEST_PROGRESS images=7936/10000 correct=7670 accuracy=96.6482% class_scores_exact=79360/79360
+MNIST OFFICIAL_TEST_PROGRESS images=8192/10000 correct=7922 accuracy=96.7041% class_scores_exact=81920/81920
+MNIST OFFICIAL_TEST_PROGRESS images=8448/10000 correct=8176 accuracy=96.7803% class_scores_exact=84480/84480
+MNIST OFFICIAL_TEST_PROGRESS images=8704/10000 correct=8430 accuracy=96.8520% class_scores_exact=87040/87040
+MNIST OFFICIAL_TEST_PROGRESS images=8960/10000 correct=8686 accuracy=96.9420% class_scores_exact=89600/89600
+MNIST OFFICIAL_TEST_PROGRESS images=9216/10000 correct=8936 accuracy=96.9618% class_scores_exact=92160/92160
+MNIST OFFICIAL_TEST_PROGRESS images=9472/10000 correct=9190 accuracy=97.0228% class_scores_exact=94720/94720
+MNIST OFFICIAL_TEST_PROGRESS images=9728/10000 correct=9437 accuracy=97.0086% class_scores_exact=97280/97280
+MNIST OFFICIAL_TEST_PROGRESS images=9984/10000 correct=9679 accuracy=96.9451% class_scores_exact=99840/99840
+MNIST OFFICIAL_TEST_PROGRESS images=10000/10000 correct=9695 accuracy=96.9500% class_scores_exact=100000/100000
+MNIST OFFICIAL_TEST_PASS correct=9695/10000 accuracy=96.9500% score_values=100000 score_mismatches=0 saved_predictions_exact=True
+elapsed_seconds=27.397 scope=hardware-matched software evaluation

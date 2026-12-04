@@ -1,0 +1,215 @@
+{
+  "dataset": "Fashion-MNIST",
+  "samples": 10,
+  "selection": "First official test occurrence of each clothing class, selected without consulting predictions",
+  "cases": [
+    {
+      "sample": 0,
+      "official_index": 19,
+      "label": 0,
+      "seed": 20263121,
+      "prediction": 0,
+      "input_events": 5358,
+      "hidden_events": 852,
+      "rejected_cycles": 116
+    },
+    {
+      "sample": 1,
+      "official_index": 2,
+      "label": 1,
+      "seed": 20263104,
+      "prediction": 1,
+      "input_events": 3270,
+      "hidden_events": 718,
+      "rejected_cycles": 97
+    },
+    {
+      "sample": 2,
+      "official_index": 1,
+      "label": 2,
+      "seed": 20263103,
+      "prediction": 2,
+      "input_events": 6240,
+      "hidden_events": 864,
+      "rejected_cycles": 100
+    },
+    {
+      "sample": 3,
+      "official_index": 13,
+      "label": 3,
+      "seed": 20263115,
+      "prediction": 3,
+      "input_events": 2724,
+      "hidden_events": 590,
+      "rejected_cycles": 98
+    },
+    {
+      "sample": 4,
+      "official_index": 6,
+      "label": 4,
+      "seed": 20263108,
+      "prediction": 4,
+      "input_events": 1742,
+      "hidden_events": 734,
+      "rejected_cycles": 93
+    },
+    {
+      "sample": 5,
+      "official_index": 8,
+      "label": 5,
+      "seed": 20263110,
+      "prediction": 5,
+      "input_events": 630,
+      "hidden_events": 483,
+      "rejected_cycles": 101
+    },
+    {
+      "sample": 6,
+      "official_index": 4,
+      "label": 6,
+      "seed": 20263106,
+      "prediction": 6,
+      "input_events": 3886,
+      "hidden_events": 770,
+      "rejected_cycles": 96
+    },
+    {
+      "sample": 7,
+      "official_index": 9,
+      "label": 7,
+      "seed": 20263111,
+      "prediction": 7,
+      "input_events": 1568,
+      "hidden_events": 622,
+      "rejected_cycles": 103
+    },
+    {
+      "sample": 8,
+      "official_index": 18,
+      "label": 8,
+      "seed": 20263120,
+      "prediction": 8,
+      "input_events": 3884,
+      "hidden_events": 686,
+      "rejected_cycles": 89
+    },
+    {
+      "sample": 9,
+      "official_index": 0,
+      "label": 9,
+      "seed": 20263102,
+      "prediction": 9,
+      "input_events": 2133,
+      "hidden_events": 700,
+      "rejected_cycles": 103
+    }
+  ],
+  "steps": 32,
+  "rom_audit": {
+    "input_weights_checked": 37632,
+    "padding_bytes_checked": 23808,
+    "output_lut_class_entries_checked": 1920,
+    "biases_thresholds_exact": true,
+    "all_binary_mask_prefix_bounds": [
+      -3206,
+      3200
+    ],
+    "bounds": {
+      "weight_bits": 8,
+      "input_weight_range": [
+        -97,
+        69
+      ],
+      "output_weight_range": [
+        -127,
+        127
+      ],
+      "proved_tile_lane12_bounds": [
+        [
+          -203,
+          208
+        ],
+        [
+          -171,
+          173
+        ],
+        [
+          -198,
+          217
+        ],
+        [
+          -157,
+          221
+        ]
+      ],
+      "proved_full_hidden_U13_bounds": [
+        -3225,
+        3256
+      ],
+      "proved_output_U16_bounds": [
+        -2653,
+        2130
+      ],
+      "scope": "All possible binary input masks, including repeated Poisson spikes; not just observed samples"
+    }
+  },
+  "golden_check": "Independent int64 reference equals quantized PyTorch for all 100 final scores",
+  "rtl_sha256": {
+    "mnist_image_top.sv": "7f8506edd8cd8815157df6d045635161206a2261ba394e0c0cc047f896b72065",
+    "mnist_output.sv": "4ab5294b4065d4164483eae18f8f74ecfb1d53b63cc3bfac10d4b2147eebcb89",
+    "mnist_output_lif.sv": "46b54705d2982bf5fa81f2f52af8bf0d383105c7e52f44b59992638b3b6c0119",
+    "mnist_poisson_encoder.sv": "166489d0bfe4b6d643a11bea240bcf115c2eeab129b401af539aeefba022243c",
+    "mnist_snn_top.sv": "f02d06188bbe99210a08ffcb29d232473038af219d4840125d0eb102cdba7e39",
+    "mnist_tile_pe.sv": "9a24b57b082e011ef7e7e35a9d9c8040ce7f6322589d446cb156c606438fd1b9",
+    "snn_input_dsp.sv": "6f9a8dbe145180c7e21c758ae82d9a36916bb45af9e7f7b8169c7ed9387960ab",
+    "snn_lif_one.sv": "4a02bc4d2067ffbcf98327a63539a923d4aa17d2f6aed0cea7e3deeb7fe0b0f1",
+    "snn_params.vh": "2586581a37e1635192b977b450692059e6909085e0f93236bbbd23b39ef19c6c"
+  },
+  "rom_sha256": {
+    "h0_bias.mem": "aa7d7a63839fc65aa2e08836230292ece9e86122fe22b821a67d49c2629240db",
+    "h0_pair0.mem": "3cb958da68aa4344504e00f256fef036cd667e215eb2fc94ccd49972bc93c52c",
+    "h0_pair1.mem": "385fa2357f01904813b8d8904ace69bca232b544dde7f49ace6a8f1b3917b75f",
+    "h0_pair2.mem": "570632dcd81acc3e79b0cbeadc20ab8ce5b63bd94730d0cb2a30fb1563f5c13f",
+    "h0_pair3.mem": "41409cf486b4e0886cef1bffe1f9da89c33d4e682d54c46c2d4a0c7c952bfb16",
+    "h0_pair4.mem": "d34adb9a964f6352bf0d3fe3f13039a3bfe20a262194c4bd914e182d37aeca31",
+    "h0_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "h1_bias.mem": "8334ae8e5ea035c0756741d4fc59e5f1f99b9b31c3ddf783fc050c1acef3df02",
+    "h1_pair0.mem": "f4d784aca309ad764463adb4c59fc4b885591faeb8f5fbb57f777e14b88e762e",
+    "h1_pair1.mem": "4e879e4f71a4b92214306494049667dac6647c1f8c579124eb2037fe5e5dd5a4",
+    "h1_pair2.mem": "9ac41eacfeb6e576ffc7e7e6af828a55988e7d24b8becdfbd78c837e06f325d7",
+    "h1_pair3.mem": "d093a6e68a240200920c9a484e2855c2c4fe42b84bf0b9038166412e1c456632",
+    "h1_pair4.mem": "65ed032ad935974915250d337111e124687912605b4913a1e7139557c3818706",
+    "h1_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "h2_bias.mem": "9a96d7f73a364d87fc85621e84550019fb081d762e697879cc91765b6dc5fd02",
+    "h2_pair0.mem": "cb0343e2849682004947c77e6cf1364d1b4af454cbd3b27fd28b13c24474d0ac",
+    "h2_pair1.mem": "e06b05f48d7517a038af522727212adcc851638036d4815bfb5f8928d40fcd14",
+    "h2_pair2.mem": "dae7ce008fa20c912f3efe97ef3d48ba66dcfd8b5521ece98b999a3e16f90ff5",
+    "h2_pair3.mem": "f436dd38793c708ecb20d104cd6a8bf650375b56357de3f90e63102da1e4434d",
+    "h2_pair4.mem": "e79f04967a0a1b84cc39175c29f6c8b84efcd1b6017d413cafe67cd5de2c3fdf",
+    "h2_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "out_bias.mem": "7d0101ef4ee8d8ff8dc006c5a71957b529e8a301060b5468a0c985a15f5d6602",
+    "out_p0_lut.mem": "49b0f328294e328bd3ed8122189342db1aa778ed64a0cf088f00a8e69edb425d",
+    "out_p1_lut.mem": "16222a89ce8c98684388310db32b8e6323265416de2109b64cec44596dc74de9",
+    "out_p2_lut.mem": "cde1ca7b6d90d86660dc2ae31abe102cda53c8982da6e7425586a5f74de3e7ed",
+    "out_threshold.mem": "7434f579ef9279f83b8809cbb9d468bc53e1e7006450a8e30e3ed73fad7f42a4"
+  },
+  "checkpoint_sha256": "fb898b097852d528c94bb4dc1eaf1955b7258753c56412a4be8db6122de83b69",
+  "native_checkpoint_path": "Fashion-MNIST.runs/impl_1/mnist_image_top_routed.dcp",
+  "native_checkpoint_sha256": "016c9cb12af6c775ecace9f162af67a5e0401dbc66ce66fc590cea1846b0d5b8",
+  "clock_period_ns": 7.0,
+  "simulation_mode": "Post-route functional netlist WITHOUT SDF; one continuous ten-image SAIF",
+  "simulation_sha256": {
+    "constraints/mnist.xdc": "35a5258700ada6fe3f981c81b7169d15fc4ed82e659eb3048ead511c04f91009",
+    "sim/tb_mnist_power.sv": "11279d83b767bb765adcb11afbb9ac26757dbb9c8a7dc9259530cf92ccbfe8f5",
+    "sim/power_clock.vh": "2673126df8e152c1c0de925273146837a225b9008febabeaadc119accb94190b",
+    "build_fashion/power_clock.tcl": "861877ed12097cb3be7fc3e6e0db8a167ecc164907b24013d2bb5cfc3a827ae0",
+    "scripts/power_activity.tcl": "d5be2c72416f7d41dc9ea50374ee7e659d2b48df06b9bc174e7098efdacc939c",
+    "build_fashion/mnist_image_funcsim.v": "d20c27ad6223e298850a3cf995d440c31f4492500fb8516133933bb1258498c9",
+    "build_fashion/power_scopes.tcl": "8be2a605e962630e385a6507584b83d45a5a6cd6805d340ea9954d23b20e8289"
+  },
+  "vector_sha256": {
+    "pixels.mem": "0b111e472f342696f6451baf2720c7440d7ede5ab61dbcc164c5024974427069",
+    "scores.mem": "4bdddffabbe8b889eb180d51a0b498b5657f881a8c6a2dd2df6fa792eb0c25b7",
+    "seeds.mem": "f9106f9084629db9b1e8ed3c19dd2f686db2c52d59cd8898231d343308cb82e3"
+  }
+}

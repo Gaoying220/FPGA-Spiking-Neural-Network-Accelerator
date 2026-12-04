@@ -1,0 +1,13 @@
+FASHION-MNIST FINAL RESULT
+OFFICIAL_TEST = 8679/10000 = 86.79% (software with exact hardware PRNG)
+INDEPENDENT_INT64 = 10000/10000 images; 100000/100000 scores exact vs quantized model
+MODEL = 784-48-10 INT8 Poisson T32; EPOCH = 33
+IVERILOG = 35/35 PASS; 350/350 scores exact; MAX_ABS_ERROR = 0
+XSIM = 10/10 post-route functional PASS; no SDF
+CLOCK = 142.857143 MHz / 7.000 ns; WNS = 0.044 ns; WHS = 0.096 ns
+RESOURCES = {"lut": 8543, "ff": 16643, "bram36": 18, "bram18": 1, "dsp": 45, "bram_tiles": 18.5, "slice": 4864}
+FULL_LATENCY = 9918.600 cycles = 69.430200 us (ten-image mean)
+CORE_PREENCODED = 4249 cycles = 29.743 us
+POWER = 0.295 W; DYNAMIC = 0.172 W; STATIC = 0.123 W
+ENERGY = 20.486 uJ/image (continuous ten-image SAIF estimate)
+COMPUTE_RTL_IDENTICAL_TO_MNIST = YES

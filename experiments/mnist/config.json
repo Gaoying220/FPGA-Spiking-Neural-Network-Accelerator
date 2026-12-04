@@ -1,0 +1,21 @@
+{
+  "download_only": false,
+  "encoding": "poisson",
+  "steps": 32,
+  "epochs": 30,
+  "qat_epochs": 10,
+  "batch_size": 256,
+  "learning_rate": 0.003,
+  "threads": 4,
+  "seed": 20261102,
+  "warm_start": null,
+  "input_features": 784,
+  "hidden_neurons": 48,
+  "classes": 10,
+  "hidden_scale": 64,
+  "output_scale": 128,
+  "train_count": 55000,
+  "validation_count": 5000,
+  "test_used_for_selection": false,
+  "split_sha256": "921c26e20567d85501be4be616762238f69fb1f984b1c1a8e3a2c130609da520"
+}

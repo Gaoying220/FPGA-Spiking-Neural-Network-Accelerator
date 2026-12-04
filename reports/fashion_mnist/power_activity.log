@@ -1,0 +1,132 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sat Nov  7 18:01:10 2026
+# Process ID: 7836
+# Current directory: <original_workspace>/SNN_optimize/Fashion-MNIST/build_fashion
+# Command line: xsim.exe -log ../reports_fashion/power_functional_activity.log -mode tcl -source {xsim.dir/mnist_power142/xsim_script.tcl}
+# Log file: <original_workspace>/SNN_optimize/Fashion-MNIST/build_fashion/../reports_fashion/power_functional_activity.log
+# Journal file: <original_workspace>/SNN_optimize/Fashion-MNIST/build_fashion/xsim.jou
+# Running On: LAPTOP-KJDDNFA8, OS: Windows, CPU Frequency: 3187 MHz, CPU Physical cores: 12, Host memory: 34071 MB
+#-----------------------------------------------------------
+source xsim.dir/mnist_power142/xsim_script.tcl
+# xsim {mnist_power142} -autoloadwcfg -tclbatch {../scripts/power_activity.tcl}
+Time resolution is 1 fs
+source ../scripts/power_activity.tcl
+## set root [file normalize [file join [file dirname [info script]] ..]]
+## source "$root/build_fashion/power_clock.tcl"
+### set power_initial_fs 182000000
+## run $power_initial_fs fs
+## source "$root/build_fashion/power_scopes.tcl"
+### set power_scopes {/tb_mnist_power/dut /tb_mnist_power/dut/u_core /tb_mnist_power/dut/u_encoder {/tb_mnist_power/dut/u_core/g_stream[0].g_lif[0].u_lif} {/tb_mnist_power/dut/u_core/g_stream[0].g_lif[1].u_lif} {/tb_mnist_power/dut/u_core/g_stream[0].g_lif[2].u_lif} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe} {/tb_mnist_power/dut/u_core/g_stream[1].g_lif[0].u_lif} {/tb_mnist_power/dut/u_core/g_stream[1].g_lif[1].u_lif} {/tb_mnist_power/dut/u_core/g_stream[1].g_lif[2].u_lif} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe} {/tb_mnist_power/dut/u_core/g_stream[2].g_lif[0].u_lif} {/tb_mnist_power/dut/u_core/g_stream[2].g_lif[1].u_lif} {/tb_mnist_power/dut/u_core/g_stream[2].g_lif[2].u_lif} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe} /tb_mnist_power/dut/u_core/u_output {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[0].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[0].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[0].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[1].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[1].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[1].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[2].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[2].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[2].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[3].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[3].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[3].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[4].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[4].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[0].u_pe/g_row[4].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[0].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[0].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[0].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[1].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[1].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[1].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[2].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[2].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[2].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[3].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[3].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[3].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[4].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[4].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[1].u_pe/g_row[4].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[0].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[0].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[0].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[1].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[1].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[1].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[2].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[2].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[2].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[3].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[3].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[3].g_column[2].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[4].g_column[0].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[4].g_column[1].u_dsp} {/tb_mnist_power/dut/u_core/g_stream[2].u_pe/g_row[4].g_column[2].u_dsp} /tb_mnist_power/dut/u_core/u_output/u_lif}
+## set power_objects {}
+## set pending_scopes [list /tb_mnist_power/dut]
+## set matched_scope_count 0
+## while {[llength $pending_scopes]} {
+##     set power_scope [lindex $pending_scopes 0]
+##     set pending_scopes [lrange $pending_scopes 1 end]
+##     current_scope $power_scope
+##     set power_objects [concat $power_objects [get_objects *]]
+##     incr matched_scope_count
+##     foreach child_scope [get_scopes -quiet *] {
+##         regsub -all {/| } $child_scope {} logical_scope
+##         if {[lsearch -exact $power_scopes $logical_scope] >= 0} {
+##             lappend pending_scopes $child_scope
+##         }
+##     }
+## }
+## current_scope /tb_mnist_power
+## if {$matched_scope_count != [llength $power_scopes]} {error "Design scope coverage is incomplete"}
+## puts "POWER_ACTIVITY_SCOPES=$matched_scope_count OBJECTS=[llength $power_objects]"
+POWER_ACTIVITY_SCOPES=62 OBJECTS=18673
+## open_saif "$root/reports_fashion/image_active_recording.saif"
+## log_saif $power_objects
+## run all
+POWER_BEGIN image=1/10 sample=0 sim_time=189000000
+POWER_PIXELS_LOADED image=1/10 pixels=784 sim_time=5684000000
+POWER_PROGRESS image=1/10 elapsed_cycles=2500 sim_time=17700000000
+POWER_PROGRESS image=1/10 elapsed_cycles=5000 sim_time=35200000000
+POWER_PROGRESS image=1/10 elapsed_cycles=7500 sim_time=52700000000
+POWER_IMAGE sample=0 first_clock=29 done_clock=9964 cycles=9935 first_interval=0 class=0 load=784 encoder=8751 snn_active=4238 rejected=116 start_cycles=9936
+POWER_SAMPLE_PASS sample=0 sim_time=69748000000
+POWER_BEGIN image=2/10 sample=1 sim_time=69748000000
+POWER_PIXELS_LOADED image=2/10 pixels=784 sim_time=75243000000
+POWER_PROGRESS image=2/10 elapsed_cycles=2500 sim_time=87259000000
+POWER_PROGRESS image=2/10 elapsed_cycles=5000 sim_time=104759000000
+POWER_PROGRESS image=2/10 elapsed_cycles=7500 sim_time=122259000000
+POWER_IMAGE sample=1 first_clock=9966 done_clock=19882 cycles=9916 first_interval=9937 class=1 load=784 encoder=8732 snn_active=4238 rejected=97 start_cycles=9917
+POWER_SAMPLE_PASS sample=1 sim_time=139174000000
+POWER_BEGIN image=3/10 sample=2 sim_time=139174000000
+POWER_PIXELS_LOADED image=3/10 pixels=784 sim_time=144669000000
+POWER_PROGRESS image=3/10 elapsed_cycles=2500 sim_time=156685000000
+POWER_PROGRESS image=3/10 elapsed_cycles=5000 sim_time=174185000000
+POWER_PROGRESS image=3/10 elapsed_cycles=7500 sim_time=191685000000
+POWER_IMAGE sample=2 first_clock=19884 done_clock=29803 cycles=9919 first_interval=9918 class=2 load=784 encoder=8735 snn_active=4238 rejected=100 start_cycles=9920
+POWER_SAMPLE_PASS sample=2 sim_time=208621000000
+POWER_BEGIN image=4/10 sample=3 sim_time=208621000000
+POWER_PIXELS_LOADED image=4/10 pixels=784 sim_time=214116000000
+POWER_PROGRESS image=4/10 elapsed_cycles=2500 sim_time=226132000000
+POWER_PROGRESS image=4/10 elapsed_cycles=5000 sim_time=243632000000
+POWER_PROGRESS image=4/10 elapsed_cycles=7500 sim_time=261132000000
+POWER_IMAGE sample=3 first_clock=29805 done_clock=39722 cycles=9917 first_interval=9921 class=3 load=784 encoder=8733 snn_active=4238 rejected=98 start_cycles=9918
+POWER_SAMPLE_PASS sample=3 sim_time=278054000000
+POWER_BEGIN image=5/10 sample=4 sim_time=278054000000
+POWER_PIXELS_LOADED image=5/10 pixels=784 sim_time=283549000000
+POWER_PROGRESS image=5/10 elapsed_cycles=2500 sim_time=295565000000
+POWER_PROGRESS image=5/10 elapsed_cycles=5000 sim_time=313065000000
+POWER_PROGRESS image=5/10 elapsed_cycles=7500 sim_time=330565000000
+POWER_IMAGE sample=4 first_clock=39724 done_clock=49636 cycles=9912 first_interval=9919 class=4 load=784 encoder=8728 snn_active=4238 rejected=93 start_cycles=9913
+POWER_SAMPLE_PASS sample=4 sim_time=347452000000
+POWER_BEGIN image=6/10 sample=5 sim_time=347452000000
+POWER_PIXELS_LOADED image=6/10 pixels=784 sim_time=352947000000
+POWER_PROGRESS image=6/10 elapsed_cycles=2500 sim_time=364963000000
+POWER_PROGRESS image=6/10 elapsed_cycles=5000 sim_time=382463000000
+POWER_PROGRESS image=6/10 elapsed_cycles=7500 sim_time=399963000000
+POWER_IMAGE sample=5 first_clock=49638 done_clock=59558 cycles=9920 first_interval=9914 class=5 load=784 encoder=8736 snn_active=4238 rejected=101 start_cycles=9921
+POWER_SAMPLE_PASS sample=5 sim_time=416906000000
+POWER_BEGIN image=7/10 sample=6 sim_time=416906000000
+POWER_PIXELS_LOADED image=7/10 pixels=784 sim_time=422401000000
+POWER_PROGRESS image=7/10 elapsed_cycles=2500 sim_time=434417000000
+POWER_PROGRESS image=7/10 elapsed_cycles=5000 sim_time=451917000000
+POWER_PROGRESS image=7/10 elapsed_cycles=7500 sim_time=469417000000
+POWER_IMAGE sample=6 first_clock=59560 done_clock=69475 cycles=9915 first_interval=9922 class=6 load=784 encoder=8731 snn_active=4238 rejected=96 start_cycles=9916
+POWER_SAMPLE_PASS sample=6 sim_time=486325000000
+POWER_BEGIN image=8/10 sample=7 sim_time=486325000000
+POWER_PIXELS_LOADED image=8/10 pixels=784 sim_time=491820000000
+POWER_PROGRESS image=8/10 elapsed_cycles=2500 sim_time=503836000000
+POWER_PROGRESS image=8/10 elapsed_cycles=5000 sim_time=521336000000
+POWER_PROGRESS image=8/10 elapsed_cycles=7500 sim_time=538836000000
+POWER_IMAGE sample=7 first_clock=69477 done_clock=79399 cycles=9922 first_interval=9917 class=7 load=784 encoder=8738 snn_active=4238 rejected=103 start_cycles=9923
+POWER_SAMPLE_PASS sample=7 sim_time=555793000000
+POWER_BEGIN image=9/10 sample=8 sim_time=555793000000
+POWER_PIXELS_LOADED image=9/10 pixels=784 sim_time=561288000000
+POWER_PROGRESS image=9/10 elapsed_cycles=2500 sim_time=573304000000
+POWER_PROGRESS image=9/10 elapsed_cycles=5000 sim_time=590804000000
+POWER_PROGRESS image=9/10 elapsed_cycles=7500 sim_time=608304000000
+POWER_IMAGE sample=8 first_clock=79401 done_clock=89309 cycles=9908 first_interval=9924 class=8 load=784 encoder=8724 snn_active=4238 rejected=89 start_cycles=9909
+POWER_SAMPLE_PASS sample=8 sim_time=625163000000
+POWER_BEGIN image=10/10 sample=9 sim_time=625163000000
+POWER_PIXELS_LOADED image=10/10 pixels=784 sim_time=630658000000
+POWER_PROGRESS image=10/10 elapsed_cycles=2500 sim_time=642674000000
+POWER_PROGRESS image=10/10 elapsed_cycles=5000 sim_time=660174000000
+POWER_PROGRESS image=10/10 elapsed_cycles=7500 sim_time=677674000000
+POWER_IMAGE sample=9 first_clock=89311 done_clock=99233 cycles=9922 first_interval=9910 class=9 load=784 encoder=8738 snn_active=4238 rejected=103 start_cycles=9923
+POWER_SAMPLE_PASS sample=9 sim_time=694631000000
+POWER_ACTIVE_PASS samples=10 stop_ns=694631000000
+$stop called at time : 694631 ns : File "<original_workspace>/SNN_optimize/Fashion-MNIST/sim/tb_mnist_power.sv" Line 77
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:19:39 . Memory (MB): peak = 226.898 ; gain = 0.000
+## close_saif
+## file rename -force "$root/reports_fashion/image_active_recording.saif" "$root/reports_fashion/image_active.saif"
+## open_saif "$root/reports_fashion/image_idle_recording.saif"
+## log_saif $power_objects
+## run all
+POWER_IDLE_PASS clocks=10000 stop_ns=764631000000
+$finish called at time : 764631 ns : File "<original_workspace>/SNN_optimize/Fashion-MNIST/sim/tb_mnist_power.sv" Line 81
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:30 . Memory (MB): peak = 226.898 ; gain = 0.000
+## close_saif
+## file rename -force "$root/reports_fashion/image_idle_recording.saif" "$root/reports_fashion/image_idle.saif"
+## quit
+INFO: xsimkernel Simulation Memory Usage: 149696 KB (Peak: 149696 KB), Simulation CPU Usage: 1169515 ms
+INFO: [Common 17-206] Exiting xsim at Sat Nov  7 18:21:22 2026...

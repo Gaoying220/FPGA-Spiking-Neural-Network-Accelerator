@@ -1,0 +1,451 @@
+{
+  "created_local": "2026-11-07T18:18:55.203132+08:00",
+  "architecture": "Paired-row DSP48E1 three-operand FOUR12, 3 flows x 5 rows x 3 time columns, streaming LIF",
+  "device": "xc7a200tfbg676-2",
+  "frequency_mhz": 142.85714285714286,
+  "period_ns": 7.0,
+  "resources": {
+    "lut": 8536,
+    "ff": 16615,
+    "bram36": 18,
+    "bram18": 1,
+    "dsp": 45,
+    "bram_tile": 18.5,
+    "slice": 4985
+  },
+  "utilization_percent": {
+    "lut": 6.341753343239227,
+    "ff": 6.171991084695394,
+    "bram_tile": 5.068493150684931,
+    "dsp": 6.081081081081082,
+    "slice": 14.814264487369986
+  },
+  "hierarchy": {
+    "mnist_image_top": {
+      "lut": 8536,
+      "ff": 16615,
+      "bram36": 18,
+      "bram18": 1,
+      "dsp": 45
+    },
+    "(mnist_image_top)": {
+      "lut": 6,
+      "ff": 727,
+      "bram36": 4,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "u_core": {
+      "lut": 7013,
+      "ff": 10956,
+      "bram36": 14,
+      "bram18": 0,
+      "dsp": 45
+    },
+    "(u_core)": {
+      "lut": 668,
+      "ff": 3825,
+      "bram36": 8,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_stream[0].g_lif[0].u_lif": {
+      "lut": 27,
+      "ff": 25,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_stream[0].g_lif[1].u_lif": {
+      "lut": 32,
+      "ff": 25,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_stream[0].g_lif[2].u_lif": {
+      "lut": 28,
+      "ff": 25,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_stream[0].u_pe": {
+      "lut": 1085,
+      "ff": 2058,
+      "bram36": 1,
+      "bram18": 0,
+      "dsp": 15
+    },
+    "(g_stream[0].u_pe)": {
+      "lut": 512,
+      "ff": 2058,
+      "bram36": 1,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_row[0].g_column[0].u_dsp": {
+      "lut": 32,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[0].g_column[1].u_dsp": {
+      "lut": 32,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[0].g_column[2].u_dsp": {
+      "lut": 32,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[1].g_column[0].u_dsp": {
+      "lut": 32,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[1].g_column[1].u_dsp": {
+      "lut": 32,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[1].g_column[2].u_dsp": {
+      "lut": 31,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[2].g_column[0].u_dsp": {
+      "lut": 31,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[2].g_column[1].u_dsp": {
+      "lut": 32,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[2].g_column[2].u_dsp": {
+      "lut": 32,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[3].g_column[0].u_dsp": {
+      "lut": 32,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[3].g_column[1].u_dsp": {
+      "lut": 32,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[3].g_column[2].u_dsp": {
+      "lut": 32,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[4].g_column[0].u_dsp": {
+      "lut": 63,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[4].g_column[1].u_dsp": {
+      "lut": 63,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_row[4].g_column[2].u_dsp": {
+      "lut": 65,
+      "ff": 0,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 1
+    },
+    "g_stream[1].g_lif[0].u_lif": {
+      "lut": 72,
+      "ff": 32,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_stream[1].g_lif[1].u_lif": {
+      "lut": 66,
+      "ff": 32,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_stream[1].g_lif[2].u_lif": {
+      "lut": 66,
+      "ff": 32,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_stream[1].u_pe": {
+      "lut": 730,
+      "ff": 1671,
+      "bram36": 1,
+      "bram18": 0,
+      "dsp": 15
+    },
+    "(g_stream[1].u_pe)": {
+      "lut": 156,
+      "ff": 1671,
+      "bram36": 1,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_stream[2].g_lif[0].u_lif": {
+      "lut": 59,
+      "ff": 34,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_stream[2].g_lif[1].u_lif": {
+      "lut": 48,
+      "ff": 34,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_stream[2].g_lif[2].u_lif": {
+      "lut": 49,
+      "ff": 34,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "g_stream[2].u_pe": {
+      "lut": 2411,
+      "ff": 2165,
+      "bram36": 4,
+      "bram18": 0,
+      "dsp": 15
+    },
+    "(g_stream[2].u_pe)": {
+      "lut": 1838,
+      "ff": 2165,
+      "bram36": 4,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "u_output": {
+      "lut": 1744,
+      "ff": 964,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "(u_output)": {
+      "lut": 745,
+      "ff": 481,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "u_lif": {
+      "lut": 999,
+      "ff": 483,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": 0
+    },
+    "u_encoder": {
+      "lut": 1518,
+      "ff": 4932,
+      "bram36": 0,
+      "bram18": 1,
+      "dsp": 0
+    }
+  },
+  "timing": {
+    "top": "mnist_image_top",
+    "dsp": "45",
+    "period_ns": "7.000",
+    "setup_slack_ns": "0.116",
+    "hold_slack_ns": "0.096",
+    "implementation": "Vivado_Implementation_Defaults",
+    "physical_optimization": "false"
+  },
+  "latency_cycles": {
+    "mean": 9918,
+    "min": 9908,
+    "max": 9925
+  },
+  "mean_full_latency_us": 69.426,
+  "encoded_core_cycles": 4249,
+  "encoded_core_latency_us": 29.743,
+  "snn_active_cycles": 4238,
+  "group_active_cycles": [
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    377
+  ],
+  "full_latency_reference": "9819 + rejected PRNG draw cycles + pixel stall cycles",
+  "measured_mean_first_pixel_interval_cycles": 9920.222222222223,
+  "measured_interval_rate_images_per_second": 14400.5990649211,
+  "ten_image_window_rate_images_per_second": 14400.776489868334,
+  "power_active": {
+    "total_w": 0.28,
+    "dynamic_w": 0.157,
+    "static_w": 0.123,
+    "components_w": {
+      "Clocks": 0.06,
+      "Slice Logic": 0.018,
+      "Signals": 0.042,
+      "Block RAM": 0.032,
+      "DSPs": 0.005
+    },
+    "Simulation Activity File": "<original_workspace>/SNN_optimize/MNIST/reports/image_active.saif",
+    "Design Nets Matched": "100%   (34341/34341)",
+    "Confidence Level": "High",
+    "upper_bound_fields": [],
+    "dynamic_hierarchy_w": {
+      "mnist_image_top": 0.157,
+      "u_core": 0.116,
+      "g_stream[0].u_pe": 0.024,
+      "g_stream[1].u_pe": 0.021,
+      "g_stream[2].u_pe": 0.031,
+      "g_row[4].g_column[0].u_dsp": 0.001,
+      "g_row[4].g_column[1].u_dsp": 0.001,
+      "g_row[4].g_column[2].u_dsp": 0.001,
+      "u_output": 0.004,
+      "u_lif": 0.002,
+      "u_encoder": 0.032
+    }
+  },
+  "power_idle_clock_running": {
+    "total_w": 0.157,
+    "dynamic_w": 0.034,
+    "static_w": 0.123,
+    "components_w": {
+      "Clocks": 0.034,
+      "Slice Logic": 0.001,
+      "Signals": 0.0,
+      "Block RAM": 0.0,
+      "DSPs": 0.0
+    },
+    "Simulation Activity File": "<original_workspace>/SNN_optimize/MNIST/reports/image_idle.saif",
+    "Design Nets Matched": "100%   (34341/34341)",
+    "Confidence Level": "High",
+    "upper_bound_fields": [
+      "Slice Logic"
+    ],
+    "dynamic_hierarchy_w": {
+      "mnist_image_top": 0.034,
+      "u_core": 0.023,
+      "g_stream[0].u_pe": 0.004,
+      "g_stream[1].u_pe": 0.003,
+      "g_stream[2].u_pe": 0.004,
+      "u_output": 0.002,
+      "u_encoder": 0.01
+    }
+  },
+  "saif_active_seconds": 0.000694407,
+  "energy_estimate": {
+    "aggregate_energy_uj_per_image": 19.443396,
+    "dynamic_energy_uj_per_image": 10.9021899,
+    "static_energy_uj_per_image": 8.5412061,
+    "incremental_over_idle_energy_uj_per_image": 8.541206100000002
+  },
+  "functional_netlist_workload": {
+    "images": 10,
+    "exact_final_scores": true,
+    "timing_annotated_sdf": false
+  },
+  "model_test_accuracy": 0.9695,
+  "model_test_count": 10000,
+  "weights_unchanged": true,
+  "implementation": {
+    "strategy": "Vivado Implementation Defaults",
+    "physical_optimization": false,
+    "post_route_physical_optimization": false
+  },
+  "phase_mean_cycles": {
+    "load": 784,
+    "encoder": 8734,
+    "snn_active": 4238,
+    "rejected": 99,
+    "start_cycles": 9919
+  },
+  "baseline_comparison": {
+    "encoded_core_cycles_before": 4293,
+    "core_cycle_reduction_percent": 1.0249242953645488,
+    "full_cycle_reduction": 4,
+    "full_latency_reduction_percent": 0.04031445273130485,
+    "resource_delta": {
+      "lut": 7,
+      "ff": -25,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": -36,
+      "bram_tile": 0.0,
+      "slice": 135
+    },
+    "dynamic_power_delta_w": -0.0030000000000000027,
+    "total_power_delta_w": -0.002999999999999947,
+    "energy_delta_uj_per_image": -0.21624609999999933
+  },
+  "scope": "Vivado estimate for mnist_image_top (encoder, buffers, SNN and control) plus whole-device static; not an entire SoC; OOC internal timing, 25C ambient typical silicon; NO SDF, delay-induced glitches omitted, unquantified possible power underestimation; separate STA; excludes board/host/DDR/regulator/PLL/physical IO; ten images do not prove whole-dataset power convergence",
+  "evidence_sha256": {
+    "power_activity.log": "ae623c878cc18854d25069e2680c1c2e1abeecb1b82cb44c09a091fd3b2aae8d",
+    "power_7ns_iverilog.log": "cf0900a313d38038a901afa6a5856ab01351a007da0b6570f5cf4a93a283d480",
+    "power_xelab.log": "1ad7aeb10ad3c478dba4c4e2d06cb8bc7e3595c1e2e8c87ada746f05fa2fcae3",
+    "power_activity_capture.json": "86d417b7af6cfe04156c7cb8b13475dcceaf6a4833fd177d39db4681386ee80a",
+    "image_active.saif": "a5af94d037e278d49a36c6703982a1044221c9084715719df307705ada6b45a0",
+    "image_idle.saif": "20c05e719b7a956b133e613995d893a7e3308db6d2f2275c68151155a5e4746d",
+    "image_power_active.rpt": "d9bfb9e586fce954aa6805f622d964f44817a40222f82e4f5af48308b4fcc7d2",
+    "image_power_idle.rpt": "303d983f9479dbf8c339eb87efdcecc0fb41c656ff16b34f18546cab4a0f362a",
+    "power_workload.json": "d5284d02e37b1b142069c373caf78240c7536dc17ef8b42c457beaa90b07825d",
+    "image_timing_routed.rpt": "283374bac41df48b7180cd6c46654e98e564489b442e8d59fd75218c8664f76c",
+    "three_input_baseline.json": "40854d0f56449f5f6965b698600d6debf5d207b709a3cf31bdb192b15d7a15c5",
+    "three_input_bounds.json": "d86c16c201b35cb94050a62aff0734db908c22c62f05daa47737bf02ec52fd1f"
+  },
+  "operation_accounting": {
+    "convention": "Dense ANN-equivalent; 2 operations per synaptic contribution; not actual nonzero event additions",
+    "dense_equivalent_ops_per_image": 2439168,
+    "mapped_synaptic_contributions_per_clock": 324,
+    "mapped_peak_gops": 92.57142857142858,
+    "encoded_core_equivalent_gops": 82.00813636822109,
+    "full_image_equivalent_gops": 35.13335061792412,
+    "last_row_unused_weight_inputs_per_dsp": 4
+  }
+}

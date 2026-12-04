@@ -1,0 +1,214 @@
+{
+  "samples": 10,
+  "selection": "First official test occurrence of each digit, selected without consulting predictions",
+  "cases": [
+    {
+      "sample": 0,
+      "official_index": 3,
+      "label": 0,
+      "seed": 20263105,
+      "prediction": 0,
+      "input_events": 2268,
+      "hidden_events": 653,
+      "rejected_cycles": 106
+    },
+    {
+      "sample": 1,
+      "official_index": 2,
+      "label": 1,
+      "seed": 20263104,
+      "prediction": 1,
+      "input_events": 650,
+      "hidden_events": 690,
+      "rejected_cycles": 97
+    },
+    {
+      "sample": 2,
+      "official_index": 1,
+      "label": 2,
+      "seed": 20263103,
+      "prediction": 2,
+      "input_events": 1839,
+      "hidden_events": 775,
+      "rejected_cycles": 100
+    },
+    {
+      "sample": 3,
+      "official_index": 18,
+      "label": 3,
+      "seed": 20263120,
+      "prediction": 3,
+      "input_events": 2208,
+      "hidden_events": 718,
+      "rejected_cycles": 89
+    },
+    {
+      "sample": 4,
+      "official_index": 4,
+      "label": 4,
+      "seed": 20263106,
+      "prediction": 4,
+      "input_events": 1175,
+      "hidden_events": 634,
+      "rejected_cycles": 96
+    },
+    {
+      "sample": 5,
+      "official_index": 8,
+      "label": 5,
+      "seed": 20263110,
+      "prediction": 6,
+      "input_events": 1941,
+      "hidden_events": 630,
+      "rejected_cycles": 101
+    },
+    {
+      "sample": 6,
+      "official_index": 11,
+      "label": 6,
+      "seed": 20263113,
+      "prediction": 6,
+      "input_events": 1725,
+      "hidden_events": 607,
+      "rejected_cycles": 99
+    },
+    {
+      "sample": 7,
+      "official_index": 0,
+      "label": 7,
+      "seed": 20263102,
+      "prediction": 7,
+      "input_events": 1183,
+      "hidden_events": 712,
+      "rejected_cycles": 103
+    },
+    {
+      "sample": 8,
+      "official_index": 61,
+      "label": 8,
+      "seed": 20263163,
+      "prediction": 8,
+      "input_events": 2018,
+      "hidden_events": 658,
+      "rejected_cycles": 102
+    },
+    {
+      "sample": 9,
+      "official_index": 7,
+      "label": 9,
+      "seed": 20263109,
+      "prediction": 9,
+      "input_events": 1324,
+      "hidden_events": 685,
+      "rejected_cycles": 97
+    }
+  ],
+  "steps": 32,
+  "rom_audit": {
+    "input_weights_checked": 37632,
+    "padding_bytes_checked": 23808,
+    "output_lut_class_entries_checked": 1920,
+    "biases_thresholds_exact": true,
+    "all_binary_mask_prefix_bounds": [
+      -3207,
+      3205
+    ],
+    "bounds": {
+      "weight_bits": 8,
+      "input_weight_range": [
+        -84,
+        72
+      ],
+      "output_weight_range": [
+        -127,
+        127
+      ],
+      "proved_tile_lane12_bounds": [
+        [
+          -244,
+          182
+        ],
+        [
+          -219,
+          157
+        ],
+        [
+          -184,
+          170
+        ],
+        [
+          -165,
+          202
+        ]
+      ],
+      "proved_full_hidden_U13_bounds": [
+        -3201,
+        3249
+      ],
+      "proved_output_U16_bounds": [
+        -2515,
+        2433
+      ],
+      "scope": "All possible binary input masks, including repeated Poisson spikes; not just observed samples"
+    }
+  },
+  "golden_check": "Independent int64 reference equals quantized PyTorch for all 100 final scores",
+  "rtl_sha256": {
+    "mnist_image_top.sv": "7f8506edd8cd8815157df6d045635161206a2261ba394e0c0cc047f896b72065",
+    "mnist_output.sv": "4ab5294b4065d4164483eae18f8f74ecfb1d53b63cc3bfac10d4b2147eebcb89",
+    "mnist_output_lif.sv": "46b54705d2982bf5fa81f2f52af8bf0d383105c7e52f44b59992638b3b6c0119",
+    "mnist_poisson_encoder.sv": "166489d0bfe4b6d643a11bea240bcf115c2eeab129b401af539aeefba022243c",
+    "mnist_snn_top.sv": "f02d06188bbe99210a08ffcb29d232473038af219d4840125d0eb102cdba7e39",
+    "mnist_tile_pe.sv": "9a24b57b082e011ef7e7e35a9d9c8040ce7f6322589d446cb156c606438fd1b9",
+    "snn_input_dsp.sv": "6f9a8dbe145180c7e21c758ae82d9a36916bb45af9e7f7b8169c7ed9387960ab",
+    "snn_lif_one.sv": "4a02bc4d2067ffbcf98327a63539a923d4aa17d2f6aed0cea7e3deeb7fe0b0f1",
+    "snn_params.vh": "21b54fa6d4935a44e5238dc1181ae132cfd7b5dff04db3104e205cc964b1d44d"
+  },
+  "rom_sha256": {
+    "h0_bias.mem": "0da2501c47dd04c09d8c8fecae062d53e1989c9edf78a2d32f5ee5ac448b1e01",
+    "h0_pair0.mem": "e8011f0394ff02c6de99ad808b389f1de9d406f2b384bec48701d2da948b0546",
+    "h0_pair1.mem": "3dfda4966169c6242a7f62e5117e85c53a4d054171f2568f0b95f8004c6a5f69",
+    "h0_pair2.mem": "03a362c0cc839b3c1ae9724a5588f347c3b5f9cac1cdf4908513bc0b9ef3ffb0",
+    "h0_pair3.mem": "80a799217e2d52bd1a17c583e4a5f9903857e3c54f73567dd5abcead9da8b725",
+    "h0_pair4.mem": "1b63b982e9c3de73a6ba22675c1e9c0aa87294ab064b57012f1f104f02657900",
+    "h0_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "h1_bias.mem": "b37dca38557ee3f62bb459da3186b6b2c31a243fbc29d43c46de32017d390d40",
+    "h1_pair0.mem": "fb6c894165988ae7c8946e4fdeace592f20c6e1a7e52b634d12b5b8470d74099",
+    "h1_pair1.mem": "444475b64bdda668d715c8cf013a82750a82e7c68943b2fc722a5c4da0a8355b",
+    "h1_pair2.mem": "a4c614d75b72813054cc50bf9c430ba6e6993710d497d0d4b2d782c96acf415c",
+    "h1_pair3.mem": "6c1ae0af6209b6b55ca66c8647778473d0506752ceacac5322ddd28cdbf2efa3",
+    "h1_pair4.mem": "255092f9e2befbea18b88640659fe922e61519c9aa900414b4301265db433f8d",
+    "h1_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "h2_bias.mem": "02dc984a654e33c463a42c234295d197c2fadd141f844e3949eb0081ef862d90",
+    "h2_pair0.mem": "b534e98faae4f72db8cdc3a440b7f22ab76a7a061fc210fffc19588d67bbf1a6",
+    "h2_pair1.mem": "5072974aacc7f58b358449c1bddf4f91097004368b05ef98ee8f7f6b6306c3c3",
+    "h2_pair2.mem": "8107c39ff19de0a18efd63124428dd4cad99dcde5cbdcee9e171593493a55c1b",
+    "h2_pair3.mem": "7799eb2a7f9571ab549218f0ac5909357634e88a0f00e9493322677ac3003d9d",
+    "h2_pair4.mem": "9a5290773186c58da41096f830d1839c6f38d3cdbb877fcd56760c885fda4ae5",
+    "h2_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "out_bias.mem": "5627d2b5c3a31e1369db7e284afb0b39441090c8c7533f8ee9b48e91020450c4",
+    "out_p0_lut.mem": "809cb9f27d58f6be8e5ae8f68d9bbf5e87bbd591714a2fb0f73114b057466079",
+    "out_p1_lut.mem": "43ae59aa6608275e0f32fe84ed8bd25dae3d89795941034a5f1b5576ec805490",
+    "out_p2_lut.mem": "711868dfdde1f722c32cefc5e67c5f46b249f3040e8f8c94a7073f8e9a9504f0",
+    "out_threshold.mem": "7434f579ef9279f83b8809cbb9d468bc53e1e7006450a8e30e3ed73fad7f42a4"
+  },
+  "checkpoint_sha256": "6514834181b859b8f48aa500a043f35027400acc62be4599cc4321265f4abbd8",
+  "native_checkpoint_path": "MNIST.runs/impl_1/mnist_image_top_routed.dcp",
+  "native_checkpoint_sha256": "e758ca369840435abc584e427d49e8795b24702a74bb737c0932ed89a45b1539",
+  "clock_period_ns": 7.0,
+  "simulation_mode": "Post-route functional netlist WITHOUT SDF; one continuous ten-image SAIF",
+  "simulation_sha256": {
+    "constraints/mnist.xdc": "35a5258700ada6fe3f981c81b7169d15fc4ed82e659eb3048ead511c04f91009",
+    "sim/tb_mnist_power.sv": "f3a064c1ef7e2db20982145fe95c5ee6e7282ad740c4c6c00e0bd34b7e14dccb",
+    "sim/power_clock.vh": "2673126df8e152c1c0de925273146837a225b9008febabeaadc119accb94190b",
+    "build/power_clock.tcl": "861877ed12097cb3be7fc3e6e0db8a167ecc164907b24013d2bb5cfc3a827ae0",
+    "scripts/power_activity.tcl": "5a20422931f118d69caaa8b53ab747ff7e281483dacfd583142aec9dbc5d44c6",
+    "build/mnist_image_funcsim.v": "11383bd623b95ef430350b795f3d343de23599e4fb2c6a2e385104c4d6d04fee",
+    "build/power_scopes.tcl": "8be2a605e962630e385a6507584b83d45a5a6cd6805d340ea9954d23b20e8289"
+  },
+  "vector_sha256": {
+    "pixels.mem": "95f55aad421528071925e10fe8b986ade74fc71c23cd1986e6724b8f170ecde9",
+    "scores.mem": "7a6077955e6d78e43eb5d58613c099c4e158bda4ad32d81d56b1f095bcbcc55a",
+    "seeds.mem": "b408cbb6da0538f1e061875c128f5d51e43cc18cbcdc86b75e3607b2196b7cb1"
+  }
+}

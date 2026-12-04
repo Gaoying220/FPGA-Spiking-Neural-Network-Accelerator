@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "dataset": "Fashion-MNIST",
+  "official_test_images": 10000,
+  "final_class_score_values_checked": 100000,
+  "max_score_abs_error": 0,
+  "integer_vs_quantized_torch_all_scores_exact": true,
+  "correct": 8679,
+  "accuracy": 0.8679,
+  "checkpoint_sha256": "20ed4ff2865131b1b85eec1b6155eeca16d5627abbd818ee634f5dc210ba448c",
+  "seed_rule": "20263102 + official test index",
+  "steps": 32,
+  "input_events": 35976367,
+  "rejected_cycles_sum": 989207,
+  "scores_sha256": "a8c0b2693ac507110d0a07dffd8a19c6415fae5e2b8be4c25a93907bcdf09538",
+  "driver_sha256": "b157da1eb33520dfb9a4e63100417968bd91cdcfd3087448619b61245f210514",
+  "reference_sha256": "9f70847c0648f297cce23de1fc7060102cc9fc6756689f36415a202ffddb8011",
+  "wall_seconds": 26.48559370000021,
+  "scope": "Independent NumPy int64 vs quantized PyTorch using exact hardware PRNG; software only, not full-test RTL simulation"
+}

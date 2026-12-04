@@ -1,0 +1,297 @@
+{
+  "status": "PASS",
+  "created_local": "2026-11-05T23:56:11.246124+08:00",
+  "project": "<original_workspace>/SNN_optimize/MNIST/MNIST.xpr",
+  "changed_rtl": [
+    "mnist_tile_pe.sv",
+    "snn_input_dsp.sv"
+  ],
+  "configuration": "45 DSP48E1; 3 flows x 5 rows x 3 time columns; FOUR12; 36 inputs/tile",
+  "weights_and_encoding_unchanged": true,
+  "same_rom_bytes_as_81_dsp_baseline": true,
+  "git_changes_outside_mnist": [],
+  "overflow_proof": {
+    "status": "PASS",
+    "created_local": "2026-11-05T23:26:35.298891+08:00",
+    "configuration": "3 flows x 5 DSP rows x 3 time columns; FOUR12; 36 inputs/tile",
+    "equation": "lane = PCIN + event_a*weight_a + event_b*weight_b",
+    "dsp_count": 45,
+    "int8_input_weight_range": [
+      -84,
+      72
+    ],
+    "lane12_signed_range": [
+      -2048,
+      2047
+    ],
+    "cascade_rows": [
+      {
+        "dsp_row": 0,
+        "weights_per_lane_so_far": 2,
+        "all_binary_mask_bounds": [
+          -99,
+          69
+        ]
+      },
+      {
+        "dsp_row": 1,
+        "weights_per_lane_so_far": 4,
+        "all_binary_mask_bounds": [
+          -139,
+          109
+        ]
+      },
+      {
+        "dsp_row": 2,
+        "weights_per_lane_so_far": 6,
+        "all_binary_mask_bounds": [
+          -144,
+          157
+        ]
+      },
+      {
+        "dsp_row": 3,
+        "weights_per_lane_so_far": 8,
+        "all_binary_mask_bounds": [
+          -243,
+          197
+        ]
+      },
+      {
+        "dsp_row": 4,
+        "weights_per_lane_so_far": 9,
+        "all_binary_mask_bounds": [
+          -244,
+          202
+        ]
+      }
+    ],
+    "proved_lane12_bounds": [
+      -244,
+      202
+    ],
+    "max_weights_per_lane": 9,
+    "generic_signed_int8_lane_bounds": [
+      -1152,
+      1143
+    ],
+    "tile13_bounds": [
+      -780,
+      706
+    ],
+    "all_tile_prefix13_bounds": [
+      -3207,
+      3205
+    ],
+    "rom_audit": {
+      "input_weights_checked": 37632,
+      "padding_bytes_checked": 23808,
+      "output_lut_class_entries_checked": 1920,
+      "biases_thresholds_exact": true,
+      "all_binary_mask_prefix_bounds": [
+        -3207,
+        3205
+      ],
+      "bounds": {
+        "weight_bits": 8,
+        "input_weight_range": [
+          -84,
+          72
+        ],
+        "output_weight_range": [
+          -127,
+          127
+        ],
+        "proved_tile_lane12_bounds": [
+          [
+            -244,
+            182
+          ],
+          [
+            -219,
+            157
+          ],
+          [
+            -184,
+            170
+          ],
+          [
+            -165,
+            202
+          ]
+        ],
+        "proved_full_hidden_U13_bounds": [
+          -3201,
+          3249
+        ],
+        "proved_output_U16_bounds": [
+          -2515,
+          2433
+        ],
+        "scope": "All possible binary input masks, including repeated Poisson spikes; not just observed samples"
+      }
+    },
+    "checkpoint_sha256": "3f399a14a1b0e11ed3e6ab4fe10a2959ee85a33a4b5785a0353798f9de9390a9",
+    "scope": "Analytic bounds for every binary event mask, every cascade prefix and tile prefix; not sample-only statistics",
+    "same_rom_bytes_as_baseline": true
+  },
+  "software_official_test": {
+    "correct": 9695,
+    "count": 10000,
+    "accuracy": 0.9695
+  },
+  "iverilog": {
+    "images": 35,
+    "final_score_values": 350,
+    "score_error": 0,
+    "internal_checks": {
+      "event_bits_with_inactive_padding": 905520,
+      "tile_contributions": 1219680,
+      "tile_prefix_writes": 1219680,
+      "hidden_currents": 53760,
+      "hidden_spikes": 53760,
+      "hidden_membrane_input_and_next_each": 53760,
+      "hidden_membrane_forwarded_inputs": 35280,
+      "hidden_state_final_writes": 18480,
+      "output_U_V_score_each": 11200
+    }
+  },
+  "xsim": {
+    "images": 10,
+    "final_score_values": 100,
+    "score_error": 0,
+    "sdf": false,
+    "post_route_functional": true,
+    "one_continuous_saif": true
+  },
+  "extra_tests": {
+    "primitive_cases": 4102,
+    "core_images": 2,
+    "core_with_bubbles_images": 2,
+    "stalled_images": 2,
+    "synthetic_images": 4,
+    "primitive_intentional_overflow_lane_checks": 181,
+    "intentional_overflow_scope": "Arbitrary near-limit PCIN in DSP unit test, not reachable model accumulations"
+  },
+  "encoded_core_cycles": 4249,
+  "resources": {
+    "lut": 8536,
+    "ff": 16615,
+    "bram36": 18,
+    "bram18": 1,
+    "dsp": 45,
+    "bram_tile": 18.5,
+    "slice": 4985
+  },
+  "timing": {
+    "top": "mnist_image_top",
+    "dsp": "45",
+    "period_ns": "7.000",
+    "setup_slack_ns": "0.116",
+    "hold_slack_ns": "0.096",
+    "implementation": "Vivado_Implementation_Defaults",
+    "physical_optimization": "false"
+  },
+  "mean_full_latency_us": 69.426,
+  "power": {
+    "total_w": 0.28,
+    "dynamic_w": 0.157,
+    "static_w": 0.123,
+    "components_w": {
+      "Clocks": 0.06,
+      "Slice Logic": 0.018,
+      "Signals": 0.042,
+      "Block RAM": 0.032,
+      "DSPs": 0.005
+    },
+    "Simulation Activity File": "<original_workspace>/SNN_optimize/MNIST/reports/image_active.saif",
+    "Design Nets Matched": "100%   (34341/34341)",
+    "Confidence Level": "High",
+    "upper_bound_fields": [],
+    "dynamic_hierarchy_w": {
+      "mnist_image_top": 0.157,
+      "u_core": 0.116,
+      "g_stream[0].u_pe": 0.024,
+      "g_stream[1].u_pe": 0.021,
+      "g_stream[2].u_pe": 0.031,
+      "g_row[4].g_column[0].u_dsp": 0.001,
+      "g_row[4].g_column[1].u_dsp": 0.001,
+      "g_row[4].g_column[2].u_dsp": 0.001,
+      "u_output": 0.004,
+      "u_lif": 0.002,
+      "u_encoder": 0.032
+    }
+  },
+  "baseline_comparison": {
+    "encoded_core_cycles_before": 4293,
+    "core_cycle_reduction_percent": 1.0249242953645488,
+    "full_cycle_reduction": 4,
+    "full_latency_reduction_percent": 0.04031445273130485,
+    "resource_delta": {
+      "lut": 7,
+      "ff": -25,
+      "bram36": 0,
+      "bram18": 0,
+      "dsp": -36,
+      "bram_tile": 0.0,
+      "slice": 135
+    },
+    "dynamic_power_delta_w": -0.0030000000000000027,
+    "total_power_delta_w": -0.002999999999999947,
+    "energy_delta_uj_per_image": -0.21624609999999933
+  },
+  "scope": "Vivado estimate for mnist_image_top (encoder, buffers, SNN and control) plus whole-device static; not an entire SoC; OOC internal timing, 25C ambient typical silicon; NO SDF, delay-induced glitches omitted, unquantified possible power underestimation; separate STA; excludes board/host/DDR/regulator/PLL/physical IO; ten images do not prove whole-dataset power convergence",
+  "rtl_sha256": {
+    "mnist_image_top.sv": "7f8506edd8cd8815157df6d045635161206a2261ba394e0c0cc047f896b72065",
+    "mnist_output.sv": "4ab5294b4065d4164483eae18f8f74ecfb1d53b63cc3bfac10d4b2147eebcb89",
+    "mnist_output_lif.sv": "46b54705d2982bf5fa81f2f52af8bf0d383105c7e52f44b59992638b3b6c0119",
+    "mnist_poisson_encoder.sv": "166489d0bfe4b6d643a11bea240bcf115c2eeab129b401af539aeefba022243c",
+    "mnist_snn_top.sv": "f02d06188bbe99210a08ffcb29d232473038af219d4840125d0eb102cdba7e39",
+    "mnist_tile_pe.sv": "9a24b57b082e011ef7e7e35a9d9c8040ce7f6322589d446cb156c606438fd1b9",
+    "snn_input_dsp.sv": "6f9a8dbe145180c7e21c758ae82d9a36916bb45af9e7f7b8169c7ed9387960ab",
+    "snn_lif_one.sv": "4a02bc4d2067ffbcf98327a63539a923d4aa17d2f6aed0cea7e3deeb7fe0b0f1",
+    "snn_params.vh": "21b54fa6d4935a44e5238dc1181ae132cfd7b5dff04db3104e205cc964b1d44d"
+  },
+  "rom_sha256": {
+    "h0_bias.mem": "0da2501c47dd04c09d8c8fecae062d53e1989c9edf78a2d32f5ee5ac448b1e01",
+    "h0_pair0.mem": "e8011f0394ff02c6de99ad808b389f1de9d406f2b384bec48701d2da948b0546",
+    "h0_pair1.mem": "3dfda4966169c6242a7f62e5117e85c53a4d054171f2568f0b95f8004c6a5f69",
+    "h0_pair2.mem": "03a362c0cc839b3c1ae9724a5588f347c3b5f9cac1cdf4908513bc0b9ef3ffb0",
+    "h0_pair3.mem": "80a799217e2d52bd1a17c583e4a5f9903857e3c54f73567dd5abcead9da8b725",
+    "h0_pair4.mem": "1b63b982e9c3de73a6ba22675c1e9c0aa87294ab064b57012f1f104f02657900",
+    "h0_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "h1_bias.mem": "b37dca38557ee3f62bb459da3186b6b2c31a243fbc29d43c46de32017d390d40",
+    "h1_pair0.mem": "fb6c894165988ae7c8946e4fdeace592f20c6e1a7e52b634d12b5b8470d74099",
+    "h1_pair1.mem": "444475b64bdda668d715c8cf013a82750a82e7c68943b2fc722a5c4da0a8355b",
+    "h1_pair2.mem": "a4c614d75b72813054cc50bf9c430ba6e6993710d497d0d4b2d782c96acf415c",
+    "h1_pair3.mem": "6c1ae0af6209b6b55ca66c8647778473d0506752ceacac5322ddd28cdbf2efa3",
+    "h1_pair4.mem": "255092f9e2befbea18b88640659fe922e61519c9aa900414b4301265db433f8d",
+    "h1_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "h2_bias.mem": "02dc984a654e33c463a42c234295d197c2fadd141f844e3949eb0081ef862d90",
+    "h2_pair0.mem": "b534e98faae4f72db8cdc3a440b7f22ab76a7a061fc210fffc19588d67bbf1a6",
+    "h2_pair1.mem": "5072974aacc7f58b358449c1bddf4f91097004368b05ef98ee8f7f6b6306c3c3",
+    "h2_pair2.mem": "8107c39ff19de0a18efd63124428dd4cad99dcde5cbdcee9e171593493a55c1b",
+    "h2_pair3.mem": "7799eb2a7f9571ab549218f0ac5909357634e88a0f00e9493322677ac3003d9d",
+    "h2_pair4.mem": "9a5290773186c58da41096f830d1839c6f38d3cdbb877fcd56760c885fda4ae5",
+    "h2_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "out_bias.mem": "5627d2b5c3a31e1369db7e284afb0b39441090c8c7533f8ee9b48e91020450c4",
+    "out_p0_lut.mem": "809cb9f27d58f6be8e5ae8f68d9bbf5e87bbd591714a2fb0f73114b057466079",
+    "out_p1_lut.mem": "43ae59aa6608275e0f32fe84ed8bd25dae3d89795941034a5f1b5576ec805490",
+    "out_p2_lut.mem": "711868dfdde1f722c32cefc5e67c5f46b249f3040e8f8c94a7073f8e9a9504f0",
+    "out_threshold.mem": "7434f579ef9279f83b8809cbb9d468bc53e1e7006450a8e30e3ed73fad7f42a4"
+  },
+  "evidence_sha256": {
+    "three_input_bounds.json": "d86c16c201b35cb94050a62aff0734db908c22c62f05daa47737bf02ec52fd1f",
+    "three_input_baseline.json": "40854d0f56449f5f6965b698600d6debf5d207b709a3cf31bdb192b15d7a15c5",
+    "three_input_primitive.log": "307fed76d559762ffc23ad2357f24ef77756dad7a62ba2d91baf66c6aaaa1ed7",
+    "three_input_core.log": "2ba5800553d55d655ea49656391e955d5c919224dec68dc6f5869b5d2c94cd6b",
+    "three_input_core_bubbles.log": "3cec3e7726111d67d34cc81ca14d4229e1182a99112e6f8e3824bab79ad9433a",
+    "three_input_stalls.log": "8662c7172b2c9ab0815fcb5b7d1ccf404c4d2137e1a2e3c147907a5287bacaad",
+    "three_input_synthetic.log": "c656c3f7afb3c235893a9c57bec0de5c1a04aff4aebe0384dd4760a9de4f9077",
+    "software_full_test.log": "ad736fd0a9f754b75af713e5143530e5a749f6d61ee3c334b04d84a78bcdd235",
+    "fresh35_20261104/report.json": "637acb835f49c3447869f25215bee0a89fa70a1971ec141cc529b41aa400b086",
+    "power_activity.log": "e8e3ca3c0833e856acb7eff06a6e76cbe0847dbe8d0df4bd9a76528d2027206e",
+    "power_7ns_iverilog.log": "cf0900a313d38038a901afa6a5856ab01351a007da0b6570f5cf4a93a283d480",
+    "performance_power.json": "5d0231cfb16c0623aae88ffed2aa5dd788b44267469e272fc988309d2d1fb10f"
+  }
+}

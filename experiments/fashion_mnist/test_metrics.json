@@ -1,0 +1,189 @@
+{
+  "run": "poisson_t32_h48_seed20261102",
+  "encoding": "poisson",
+  "steps": 32,
+  "best_epoch": 33,
+  "validation": {
+    "count": 5000,
+    "correct": 4375,
+    "accuracy": 0.875,
+    "loss": 0.35269007568359373,
+    "cpu_seconds": 0.6744337999989511,
+    "encoding_seed": 20261202
+  },
+  "official_test": {
+    "count": 10000,
+    "correct": 8706,
+    "accuracy": 0.8706,
+    "loss": 0.36410042552947997,
+    "cpu_seconds": 1.3508443999999145,
+    "encoding_seed": 20261202,
+    "input_events_per_image": 3598.1577,
+    "hidden_events_per_image": 708.954,
+    "input_event_density": 0.14342146444515305
+  },
+  "confusion_matrix": [
+    [
+      811,
+      2,
+      10,
+      38,
+      4,
+      2,
+      121,
+      0,
+      12,
+      0
+    ],
+    [
+      5,
+      959,
+      5,
+      22,
+      5,
+      0,
+      2,
+      0,
+      2,
+      0
+    ],
+    [
+      13,
+      0,
+      793,
+      15,
+      89,
+      0,
+      83,
+      0,
+      7,
+      0
+    ],
+    [
+      15,
+      12,
+      8,
+      898,
+      33,
+      1,
+      29,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      1,
+      118,
+      35,
+      764,
+      0,
+      76,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      949,
+      0,
+      29,
+      2,
+      19
+    ],
+    [
+      119,
+      2,
+      95,
+      42,
+      60,
+      0,
+      666,
+      0,
+      16,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      21,
+      0,
+      945,
+      0,
+      34
+    ],
+    [
+      1,
+      1,
+      5,
+      4,
+      5,
+      4,
+      10,
+      4,
+      966,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      7,
+      1,
+      37,
+      0,
+      955
+    ]
+  ],
+  "bounds": {
+    "weight_bits": 8,
+    "input_weight_range": [
+      -97,
+      69
+    ],
+    "output_weight_range": [
+      -127,
+      127
+    ],
+    "proved_tile_lane12_bounds": [
+      [
+        -203,
+        208
+      ],
+      [
+        -171,
+        173
+      ],
+      [
+        -198,
+        217
+      ],
+      [
+        -157,
+        221
+      ]
+    ],
+    "proved_full_hidden_U13_bounds": [
+      -3225,
+      3256
+    ],
+    "proved_output_U16_bounds": [
+      -2653,
+      2130
+    ],
+    "scope": "All possible binary input masks, including repeated Poisson spikes; not just observed samples"
+  },
+  "selected_for_hardware": true,
+  "weight_parameters": 38112,
+  "hidden_neurons": 48,
+  "checkpoint_sha256": "20ed4ff2865131b1b85eec1b6155eeca16d5627abbd818ee634f5dc210ba448c"
+}

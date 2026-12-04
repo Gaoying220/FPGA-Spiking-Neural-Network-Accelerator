@@ -1,0 +1,7 @@
+top=mnist_image_top
+dsp=45
+period_ns=7.000
+setup_slack_ns=0.116
+hold_slack_ns=0.096
+implementation=Vivado_Implementation_Defaults
+physical_optimization=false

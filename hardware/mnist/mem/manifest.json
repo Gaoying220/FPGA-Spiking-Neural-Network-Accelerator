@@ -1,0 +1,88 @@
+{
+  "model": "784-48-10",
+  "encoding": "poisson",
+  "steps": 32,
+  "hidden_scale": 64,
+  "output_scale": 128,
+  "hidden_threshold": 32,
+  "output_threshold": 512,
+  "dsp_count": 45,
+  "flows": 3,
+  "rows": 5,
+  "time_columns": 3,
+  "lanes_per_dsp": 4,
+  "weight_operands_per_lane": 2,
+  "last_row_weight_operands": 1,
+  "input_tile_slots": 36,
+  "input_tiles": 22,
+  "last_tile_active_slots": 28,
+  "time_groups": 11,
+  "hidden_rom_address": "{tile[4:0], subrow, neuron[3:0]}; no signmask replication for unsigned pixels",
+  "bounds": {
+    "weight_bits": 8,
+    "input_weight_range": [
+      -84,
+      72
+    ],
+    "output_weight_range": [
+      -127,
+      127
+    ],
+    "proved_tile_lane12_bounds": [
+      [
+        -244,
+        182
+      ],
+      [
+        -219,
+        157
+      ],
+      [
+        -184,
+        170
+      ],
+      [
+        -165,
+        202
+      ]
+    ],
+    "proved_full_hidden_U13_bounds": [
+      -3201,
+      3249
+    ],
+    "proved_output_U16_bounds": [
+      -2515,
+      2433
+    ],
+    "scope": "All possible binary input masks, including repeated Poisson spikes; not just observed samples"
+  },
+  "checkpoint_sha256": "3f399a14a1b0e11ed3e6ab4fe10a2959ee85a33a4b5785a0353798f9de9390a9",
+  "mem_sha256": {
+    "h0_bias.mem": "0da2501c47dd04c09d8c8fecae062d53e1989c9edf78a2d32f5ee5ac448b1e01",
+    "h0_pair0.mem": "e8011f0394ff02c6de99ad808b389f1de9d406f2b384bec48701d2da948b0546",
+    "h0_pair1.mem": "3dfda4966169c6242a7f62e5117e85c53a4d054171f2568f0b95f8004c6a5f69",
+    "h0_pair2.mem": "03a362c0cc839b3c1ae9724a5588f347c3b5f9cac1cdf4908513bc0b9ef3ffb0",
+    "h0_pair3.mem": "80a799217e2d52bd1a17c583e4a5f9903857e3c54f73567dd5abcead9da8b725",
+    "h0_pair4.mem": "1b63b982e9c3de73a6ba22675c1e9c0aa87294ab064b57012f1f104f02657900",
+    "h0_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "h1_bias.mem": "b37dca38557ee3f62bb459da3186b6b2c31a243fbc29d43c46de32017d390d40",
+    "h1_pair0.mem": "fb6c894165988ae7c8946e4fdeace592f20c6e1a7e52b634d12b5b8470d74099",
+    "h1_pair1.mem": "444475b64bdda668d715c8cf013a82750a82e7c68943b2fc722a5c4da0a8355b",
+    "h1_pair2.mem": "a4c614d75b72813054cc50bf9c430ba6e6993710d497d0d4b2d782c96acf415c",
+    "h1_pair3.mem": "6c1ae0af6209b6b55ca66c8647778473d0506752ceacac5322ddd28cdbf2efa3",
+    "h1_pair4.mem": "255092f9e2befbea18b88640659fe922e61519c9aa900414b4301265db433f8d",
+    "h1_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "h2_bias.mem": "02dc984a654e33c463a42c234295d197c2fadd141f844e3949eb0081ef862d90",
+    "h2_pair0.mem": "b534e98faae4f72db8cdc3a440b7f22ab76a7a061fc210fffc19588d67bbf1a6",
+    "h2_pair1.mem": "5072974aacc7f58b358449c1bddf4f91097004368b05ef98ee8f7f6b6306c3c3",
+    "h2_pair2.mem": "8107c39ff19de0a18efd63124428dd4cad99dcde5cbdcee9e171593493a55c1b",
+    "h2_pair3.mem": "7799eb2a7f9571ab549218f0ac5909357634e88a0f00e9493322677ac3003d9d",
+    "h2_pair4.mem": "9a5290773186c58da41096f830d1839c6f38d3cdbb877fcd56760c885fda4ae5",
+    "h2_threshold.mem": "d76e085b809b36213836757e456626f9b5a9a38f40a482527b9ee392ec1d7519",
+    "out_bias.mem": "5627d2b5c3a31e1369db7e284afb0b39441090c8c7533f8ee9b48e91020450c4",
+    "out_p0_lut.mem": "809cb9f27d58f6be8e5ae8f68d9bbf5e87bbd591714a2fb0f73114b057466079",
+    "out_p1_lut.mem": "43ae59aa6608275e0f32fe84ed8bd25dae3d89795941034a5f1b5576ec805490",
+    "out_p2_lut.mem": "711868dfdde1f722c32cefc5e67c5f46b249f3040e8f8c94a7073f8e9a9504f0",
+    "out_threshold.mem": "7434f579ef9279f83b8809cbb9d468bc53e1e7006450a8e30e3ed73fad7f42a4"
+  }
+}

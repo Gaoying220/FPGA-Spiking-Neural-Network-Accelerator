@@ -1,0 +1,64 @@
+ECHO is off.
+ECHO is off.
+
+****** xsim v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/fusion45_power/xsim_script.tcl
+# xsim {fusion45_power} -autoloadwcfg -tclbatch {<original_workspace>/paper/publish/fusion45_core_activity.tcl}
+Time resolution is 1 ps
+source <original_workspace>/paper/publish/fusion45_core_activity.tcl
+## set output <original_workspace>/paper/publish/results_45dsp_20261107/fusion_core
+## source $output/scopes.tcl
+### set design_scopes {/tb_fusion45_power/dut {/tb_fusion45_power/dut/g_hidden[0].u_pack} {/tb_fusion45_power/dut/g_hidden[0].u_pe} {/tb_fusion45_power/dut/g_hidden[1].u_pack} {/tb_fusion45_power/dut/g_hidden[1].u_pe} {/tb_fusion45_power/dut/g_hidden[2].u_pack} {/tb_fusion45_power/dut/g_hidden[2].u_pe} /tb_fusion45_power/dut/u_output {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_bram[0].u_rom} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_bram[1].u_rom} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_bram[2].u_rom} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_bram[3].u_rom} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_bram[4].u_rom} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_reduce_lif[0].u_lif} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_reduce_lif[1].u_lif} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_reduce_lif[2].u_lif} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[0].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[0].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[0].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[1].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[1].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[1].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[2].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[2].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[2].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[3].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[3].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[3].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[4].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[4].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/g_row[4].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[0].u_pe/u_lif_phase3} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_bram[0].u_rom} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_bram[1].u_rom} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_bram[2].u_rom} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_bram[3].u_rom} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_bram[4].u_rom} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_reduce_lif[0].u_lif} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_reduce_lif[1].u_lif} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_reduce_lif[2].u_lif} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[0].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[0].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[0].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[1].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[1].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[1].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[2].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[2].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[2].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[3].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[3].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[3].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[4].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[4].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/g_row[4].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[1].u_pe/u_lif_phase3} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_bram[0].u_rom} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_bram[1].u_rom} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_bram[2].u_rom} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_bram[3].u_rom} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_bram[4].u_rom} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_reduce_lif[0].u_lif} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_reduce_lif[1].u_lif} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_reduce_lif[2].u_lif} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[0].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[0].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[0].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[1].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[1].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[1].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[2].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[2].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[2].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[3].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[3].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[3].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[4].g_col[0].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[4].g_col[1].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/g_row[4].g_col[2].u_row} {/tb_fusion45_power/dut/g_hidden[2].u_pe/u_lif_phase3} {/tb_fusion45_power/dut/u_output/g_time[0].u_lif} {/tb_fusion45_power/dut/u_output/g_time[1].u_lif} {/tb_fusion45_power/dut/u_output/g_time[2].u_lif} {/tb_fusion45_power/dut/u_output/g_time[3].u_lif}}
+## run all
+$stop called at time : 240 ns : File "<original_workspace>/paper/publish/tb_fusion45_power.sv" Line 25
+## set objects {}
+## set pending [list /tb_fusion45_power/dut]
+## set matched 0
+## while {[llength $pending]} {
+##     set scope [lindex $pending 0]
+##     set pending [lrange $pending 1 end]
+##     current_scope $scope
+##     set objects [concat $objects [get_objects *]]
+##     incr matched
+##     foreach child [get_scopes -quiet *] {
+##         regsub -all {/| } $child {} logical
+##         if {[lsearch -exact $design_scopes $logical]>=0} {lappend pending $child}
+##     }
+## }
+## if {$matched != [llength $design_scopes]} {error "Incomplete scope coverage"}
+## current_scope /tb_fusion45_power
+## puts "FUSION45_POWER_SCOPES=$matched OBJECTS=[llength $objects]"
+FUSION45_POWER_SCOPES=84 OBJECTS=15128
+## open_saif $output/active.saif
+## log_saif $objects
+## run all
+FUSION45_POWER_IMAGE_PASS sample=0 case=0 scores_exact=5 cycles=1053 start_to_done_edges=1054 pred=0
+FUSION45_POWER_IMAGE_PASS sample=1 case=1 scores_exact=5 cycles=1053 start_to_done_edges=1054 pred=0
+FUSION45_POWER_IMAGE_PASS sample=2 case=8 scores_exact=5 cycles=1053 start_to_done_edges=1054 pred=1
+FUSION45_POWER_IMAGE_PASS sample=3 case=9 scores_exact=5 cycles=1053 start_to_done_edges=1054 pred=1
+FUSION45_POWER_IMAGE_PASS sample=4 case=16 scores_exact=5 cycles=1053 start_to_done_edges=1054 pred=2
+FUSION45_POWER_IMAGE_PASS sample=5 case=17 scores_exact=5 cycles=1053 start_to_done_edges=1054 pred=2
+FUSION45_POWER_IMAGE_PASS sample=6 case=24 scores_exact=5 cycles=1053 start_to_done_edges=1054 pred=3
+FUSION45_POWER_IMAGE_PASS sample=7 case=25 scores_exact=5 cycles=1053 start_to_done_edges=1054 pred=3
+FUSION45_POWER_IMAGE_PASS sample=8 case=32 scores_exact=5 cycles=1053 start_to_done_edges=1054 pred=4
+FUSION45_POWER_IMAGE_PASS sample=9 case=33 scores_exact=5 cycles=1053 start_to_done_edges=1054 pred=4
+FUSION45_POWER_ACTIVE_PASS samples=10 resets_between=0
+$stop called at time : 106140 ns : File "<original_workspace>/paper/publish/tb_fusion45_power.sv" Line 62
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:02:15 . Memory (MB): peak = 223.098 ; gain = 0.000
+## close_saif
+## open_saif $output/idle.saif
+## log_saif $objects
+## run all
+FUSION45_POWER_IDLE_PASS clocks=10000
+$stop called at time : 206140 ns : File "<original_workspace>/paper/publish/tb_fusion45_power.sv" Line 65
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:22 . Memory (MB): peak = 223.098 ; gain = 0.000
+## close_saif
+## quit
+INFO: xsimkernel Simulation Memory Usage: 103236 KB (Peak: 103236 KB), Simulation CPU Usage: 153889 ms
+INFO: [Common 17-206] Exiting xsim at Sat Nov  7 18:11:51 2026...

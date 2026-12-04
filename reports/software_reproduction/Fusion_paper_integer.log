@@ -1,0 +1,48 @@
+FUSION_PAPER_START checkpoint=<original_workspace>/software/python/vision_touch_5class/results/fusion_5class_26tactile_8vision_h48_wood6only_color/best.pt
+checkpoint_sha256=18479625d30d817dbc96bde799666e4af1083f6b4129db1c84d59c448816ecc0
+protocol=deployed integer model; force-statistics signed TTFS; frozen class-paired selection validation
+Fusion: recomputing force-statistics encoding for 5272 validation windows
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=256/5272 correct=252 accuracy=98.4375% class_scores_exact=1280/1280
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=512/5272 correct=506 accuracy=98.8281% class_scores_exact=2560/2560
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=768/5272 correct=758 accuracy=98.6979% class_scores_exact=3840/3840
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=1024/5272 correct=1007 accuracy=98.3398% class_scores_exact=5120/5120
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=1280/5272 correct=1258 accuracy=98.2812% class_scores_exact=6400/6400
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=1536/5272 correct=1509 accuracy=98.2422% class_scores_exact=7680/7680
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=1792/5272 correct=1758 accuracy=98.1027% class_scores_exact=8960/8960
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=2048/5272 correct=2012 accuracy=98.2422% class_scores_exact=10240/10240
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=2304/5272 correct=2253 accuracy=97.7865% class_scores_exact=11520/11520
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=2560/5272 correct=2496 accuracy=97.5000% class_scores_exact=12800/12800
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=2816/5272 correct=2740 accuracy=97.3011% class_scores_exact=14080/14080
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=3072/5272 correct=2987 accuracy=97.2331% class_scores_exact=15360/15360
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=3328/5272 correct=3239 accuracy=97.3257% class_scores_exact=16640/16640
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=3584/5272 correct=3495 accuracy=97.5167% class_scores_exact=17920/17920
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=3840/5272 correct=3744 accuracy=97.5000% class_scores_exact=19200/19200
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=4096/5272 correct=3987 accuracy=97.3389% class_scores_exact=20480/20480
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=4352/5272 correct=4243 accuracy=97.4954% class_scores_exact=21760/21760
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=4608/5272 correct=4499 accuracy=97.6345% class_scores_exact=23040/23040
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=4864/5272 correct=4755 accuracy=97.7590% class_scores_exact=24320/24320
+INTEGER_VALIDATION 0/256
+FUSION_PAPER_PROGRESS windows=5120/5272 correct=5011 accuracy=97.8711% class_scores_exact=25600/25600
+INTEGER_VALIDATION 0/152
+FUSION_PAPER_PROGRESS windows=5272/5272 correct=5163 accuracy=97.9325% class_scores_exact=26360/26360
+FUSION_PAPER_PASS correct=5163/5272 accuracy=97.9325% score_values=26360 score_mismatches=0 saved_predictions_exact=True
+elapsed_seconds=2.796 scope=integer software; class-paired selection validation

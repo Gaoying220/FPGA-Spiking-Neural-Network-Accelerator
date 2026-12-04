@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "dataset": "MNIST",
+  "images": 10000,
+  "correct": 9695,
+  "accuracy": 0.9695,
+  "score_values_checked": 100000,
+  "integer_vs_quantized_all_scores_exact": true,
+  "previous_predictions_exact": true,
+  "previous_integer_scores_exact": null,
+  "input_events": 16623189,
+  "rejected_draw_cycles": 989207,
+  "seed_rule": "20263102 + official test index",
+  "checkpoint_sha256": "3f399a14a1b0e11ed3e6ab4fe10a2959ee85a33a4b5785a0353798f9de9390a9",
+  "selection_sha256": "57e87ba28800c7c5f94085e8cb6e717a8bf9fbc9f06ad7002746643ec46a4a64",
+  "dataset_md5_checked": {
+    "train-images-idx3-ubyte.gz": "f68b3c2dcbeaaa9fbdd348bbdeb94873",
+    "train-labels-idx1-ubyte.gz": "d53e105ee54ea40749a09fcbcd1e9432",
+    "t10k-images-idx3-ubyte.gz": "9fb629c4189551a2d022fa330f9573f3",
+    "t10k-labels-idx1-ubyte.gz": "ec29112dd5afa0611ce80d1b7f02629c"
+  },
+  "source_sha256": {
+    "mnist_snn.py": "b689f34659460773bed83f92bc599e83a5801e09c88226a403c5cc4bc6337b24",
+    "hardware_encoding.py": "4938602d111e708e2a81d99b1bf46d30f2bbebc3a1c952150547c75c9fd0bb11",
+    "finalize.py": "91d61cc7fce43edb5db83215b9436d2f0672325f18fe6f6ef129e1d9c4e60a94"
+  },
+  "elapsed_seconds": 27.397,
+  "scope": "Reproduction of software evaluation with the existing encoder and model; not RTL or board execution."
+}

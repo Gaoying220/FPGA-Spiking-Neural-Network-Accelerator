@@ -1,0 +1,33 @@
+{
+  "checkpoint_sha256": "3f399a14a1b0e11ed3e6ab4fe10a2959ee85a33a4b5785a0353798f9de9390a9",
+  "selection_already_locked": true,
+  "encoding_only_seeds": [
+    {
+      "count": 10000,
+      "correct": 9690,
+      "accuracy": 0.969,
+      "loss": 0.1168719500631094,
+      "cpu_seconds": 1.2295256000002155,
+      "encoding_seed": 20261202
+    },
+    {
+      "count": 10000,
+      "correct": 9693,
+      "accuracy": 0.9693,
+      "loss": 0.11625852997601033,
+      "cpu_seconds": 1.225794599999972,
+      "encoding_seed": 20261203
+    },
+    {
+      "count": 10000,
+      "correct": 9705,
+      "accuracy": 0.9705,
+      "loss": 0.11582593726813793,
+      "cpu_seconds": 1.2539714999998068,
+      "encoding_seed": 20261204
+    }
+  ],
+  "mean_accuracy": 0.9695999999999999,
+  "std_accuracy": 0.0006480740698408002,
+  "scope": "One trained checkpoint, three encoding realizations; not three independent training seeds"
+}

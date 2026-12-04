@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "dataset": "Fashion-MNIST",
+  "images": 10000,
+  "correct": 8679,
+  "accuracy": 0.8679,
+  "score_values_checked": 100000,
+  "integer_vs_quantized_all_scores_exact": true,
+  "previous_predictions_exact": true,
+  "previous_integer_scores_exact": true,
+  "input_events": 35976367,
+  "rejected_draw_cycles": 989207,
+  "seed_rule": "20263102 + official test index",
+  "checkpoint_sha256": "20ed4ff2865131b1b85eec1b6155eeca16d5627abbd818ee634f5dc210ba448c",
+  "selection_sha256": "259535de4d99ce93c67a050c9deaec5de059ada9433c93b344722e4a6b5cb2e8",
+  "dataset_md5_checked": {
+    "train-images-idx3-ubyte.gz": "8d4fb7e6c68d591d4c3dfef9ec88bf0d",
+    "train-labels-idx1-ubyte.gz": "25c81989df183df01b3e8a0aad5dffbe",
+    "t10k-images-idx3-ubyte.gz": "bef4ecab320f06d8554ea6380940ec79",
+    "t10k-labels-idx1-ubyte.gz": "bb300cfdad3c16e7a12a480ee83cd310"
+  },
+  "source_sha256": {
+    "mnist_snn.py": "77418be6003f925ba791b029e30fcaf9907560d8b421bc3f86b61c06058d67dd",
+    "hardware_encoding.py": "04235f6a6f5441743e0f3bb5dc2134b586e7fdbfbac38c9421a83e9ac1d6baad",
+    "finalize.py": "9f70847c0648f297cce23de1fc7060102cc9fc6756689f36415a202ffddb8011"
+  },
+  "elapsed_seconds": 27.377,
+  "scope": "Reproduction of software evaluation with the existing encoder and model; not RTL or board execution."
+}

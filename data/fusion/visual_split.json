@@ -1,0 +1,3512 @@
+{
+  "source": "data/fusion/raw/vision",
+  "classes": [
+    "cloth",
+    "glass",
+    "metal",
+    "paper",
+    "wood"
+  ],
+  "batches": {
+    "cloth": {
+      "train": [
+        "batch-01"
+      ],
+      "val": [
+        "batch-02"
+      ]
+    },
+    "glass": {
+      "train": [
+        "batch-01"
+      ],
+      "val": [
+        "batch-02"
+      ]
+    },
+    "metal": {
+      "train": [
+        "batch-01",
+        "batch-02"
+      ],
+      "val": [
+        "batch-03",
+        "batch-04"
+      ]
+    },
+    "paper": {
+      "train": [
+        "batch-01",
+        "batch-02"
+      ],
+      "val": [
+        "batch-03",
+        "batch-04"
+      ]
+    },
+    "wood": {
+      "train": [
+        "batch-01",
+        "batch-02",
+        "batch-03"
+      ],
+      "val": [
+        "batch-04"
+      ]
+    }
+  },
+  "images": {
+    "train": [
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0001.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0002.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0003.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0004.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0005.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0006.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0007.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0008.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0009.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0010.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0011.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0012.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0013.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0014.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0015.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0016.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0017.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0018.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0019.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0020.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0021.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0022.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0023.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0024.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0025.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0026.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0027.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0028.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0029.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0030.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0031.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0032.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0033.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0034.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0035.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0036.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0037.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0038.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0039.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0040.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0041.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0042.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0043.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0044.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0045.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0046.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0047.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0048.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0049.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0050.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0051.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0052.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0053.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0054.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0055.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0056.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0057.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0058.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0059.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0060.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0061.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-01/image-0062.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0001.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0002.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0003.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0004.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0005.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0006.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0007.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0008.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0009.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0010.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0011.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0012.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0013.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0014.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0015.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0016.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0017.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0018.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0019.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0020.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0021.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0022.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0023.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0024.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0025.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0026.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0027.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0028.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0029.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0030.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0031.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0032.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0033.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0034.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0035.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0036.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0037.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0038.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0039.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0040.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0041.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0042.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0043.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0044.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0045.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0046.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0047.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0048.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0049.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0050.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0051.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0052.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0053.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0054.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0055.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0056.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0057.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0058.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0059.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0060.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0061.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0062.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0063.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-01/image-0064.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0001.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0002.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0003.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0004.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0005.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0006.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0007.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0008.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0009.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0010.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0011.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0012.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0013.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0014.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0015.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0016.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0017.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0018.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0019.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0020.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0021.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0022.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0023.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0024.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0025.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0026.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0027.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0028.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0029.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0030.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0031.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0032.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0033.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0034.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0035.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0036.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0037.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0038.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0039.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0040.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0041.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0042.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0043.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0044.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0045.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0046.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0047.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0048.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0049.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0050.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0051.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0052.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0053.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0054.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0055.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0056.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0057.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0058.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0059.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0060.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0061.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0062.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0063.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0064.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0065.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0066.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0067.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0068.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0069.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0070.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0071.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0072.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0073.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0074.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0075.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0076.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0077.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0078.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0079.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0080.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0081.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0082.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0083.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0084.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0085.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0086.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0087.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0088.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0089.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-01/image-0090.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0001.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0002.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0003.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0004.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0005.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0006.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0007.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0008.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0009.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0010.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0011.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0012.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0013.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0014.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0015.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0016.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0017.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0018.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0019.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0020.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0021.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0022.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0023.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0024.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0025.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0026.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0027.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0028.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0029.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0030.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0031.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0032.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0033.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0034.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0035.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0036.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0037.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0038.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0039.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0040.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0041.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0042.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0043.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0044.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0045.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0046.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0047.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0048.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0049.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-02/image-0050.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0001.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0002.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0003.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0004.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0005.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0006.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0007.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0008.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0009.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0010.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0011.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0012.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0013.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0014.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0015.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0016.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0017.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0018.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0019.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0020.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0021.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0022.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0023.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0024.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0025.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0026.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0027.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0028.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0029.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0030.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0031.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0032.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0033.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0034.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0035.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0036.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0037.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0038.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0039.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0040.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0041.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0042.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0043.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0044.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0045.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0046.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0047.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0048.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0049.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0050.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0051.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0052.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0053.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0054.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0055.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0056.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0057.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0058.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0059.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0060.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0061.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0062.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0063.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0064.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0065.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0066.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0067.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0068.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0069.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0070.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0071.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0072.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0073.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0074.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0075.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0076.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0077.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0078.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0079.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0080.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0081.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0082.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0083.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0084.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0085.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0086.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0087.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0088.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0089.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0090.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0091.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0092.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0093.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-01/image-0094.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0001.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0002.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0003.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0004.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0005.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0006.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0007.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0008.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0009.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0010.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0011.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0012.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0013.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0014.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0015.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0016.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0017.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0018.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0019.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0020.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0021.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0022.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0023.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0024.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0025.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0026.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0027.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0028.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0029.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0030.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0031.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0032.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0033.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0034.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0035.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0036.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0037.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0038.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0039.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0040.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0041.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0042.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0043.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0044.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0045.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0046.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0047.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0048.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0049.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0050.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0051.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0052.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0053.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0054.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0055.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0056.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0057.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0058.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0059.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0060.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0061.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0062.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0063.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0064.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0065.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0066.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0067.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0068.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0069.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0070.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-02/image-0071.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0001.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0002.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0003.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0004.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0005.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0006.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0007.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0008.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0009.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0010.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0011.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0012.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0013.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0014.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0015.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0016.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0017.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0018.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0019.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0020.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0021.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0022.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0023.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0024.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0025.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0026.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0027.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0028.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0029.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0030.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0031.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0032.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0033.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0034.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0035.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0036.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0037.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0038.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0039.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0040.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0041.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0042.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0043.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0044.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0045.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0046.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0047.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0048.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0049.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0050.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0051.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0052.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0053.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0054.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-01/image-0055.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0001.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0002.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0003.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0004.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0005.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0006.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0007.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0008.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0009.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0010.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0011.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0012.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0013.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0014.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0015.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0016.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0017.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0018.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0019.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0020.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0021.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0022.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0023.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0024.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0025.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0026.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0027.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0028.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0029.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0030.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0031.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0032.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0033.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0034.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0035.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0036.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0037.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0038.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0039.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0040.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0041.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0042.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0043.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0044.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0045.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0046.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0047.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0048.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0049.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0050.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0051.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0052.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0053.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0054.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-02/image-0055.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0001.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0002.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0003.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0004.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0005.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0006.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0007.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0008.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0009.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0010.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0011.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0012.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0013.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0014.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0015.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0016.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0017.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0018.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0019.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0020.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0021.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0022.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0023.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0024.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0025.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0026.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0027.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0028.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0029.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0030.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0031.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0032.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0033.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0034.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0035.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0036.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0037.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0038.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0039.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0040.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0041.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0042.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0043.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0044.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0045.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0046.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0047.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0048.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0049.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0050.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0051.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0052.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0053.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0054.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-03/image-0055.jpg",
+        "class": "wood"
+      }
+    ],
+    "val": [
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0001.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0002.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0003.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0004.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0005.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0006.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0007.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0008.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0009.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0010.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0011.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0012.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0013.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0014.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0015.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0016.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0017.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0018.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0019.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0020.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0021.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0022.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0023.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0024.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0025.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0026.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0027.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0028.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0029.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0030.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0031.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/cloth/batch-02/image-0032.jpg",
+        "class": "cloth"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0001.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0002.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0003.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0004.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0005.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0006.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0007.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0008.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0009.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0010.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0011.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0012.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0013.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0014.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0015.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0016.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0017.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0018.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0019.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0020.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0021.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0022.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0023.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0024.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0025.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0026.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0027.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0028.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0029.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0030.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0031.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/glass/batch-02/image-0032.jpg",
+        "class": "glass"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0001.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0002.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0003.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0004.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0005.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0006.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0007.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0008.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0009.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0010.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0011.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0012.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0013.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0014.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0015.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0016.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0017.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0018.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0019.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0020.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0021.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0022.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0023.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0024.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0025.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0026.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0027.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0028.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0029.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0030.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0031.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0032.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0033.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0034.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0035.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0036.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0037.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0038.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0039.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0040.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0041.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0042.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0043.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0044.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0045.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0046.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0047.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0048.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0049.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0050.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0051.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0052.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0053.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0054.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0055.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0056.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0057.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0058.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0059.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0060.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0061.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0062.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0063.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0064.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0065.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0066.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0067.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0068.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0069.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0070.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0071.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0072.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-03/image-0073.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0001.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0002.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0003.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0004.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0005.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0006.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0007.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0008.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0009.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0010.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0011.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0012.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0013.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0014.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0015.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0016.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0017.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0018.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0019.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0020.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0021.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/metal/batch-04/image-0022.jpg",
+        "class": "metal"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0001.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0002.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0003.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0004.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0005.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0006.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0007.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0008.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0009.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0010.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0011.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0012.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0013.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0014.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0015.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0016.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0017.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0018.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0019.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0020.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0021.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0022.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0023.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0024.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0025.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0026.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0027.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0028.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0029.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0030.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0031.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-03/image-0032.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0001.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0002.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0003.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0004.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0005.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0006.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0007.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0008.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0009.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0010.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0011.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0012.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0013.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0014.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0015.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0016.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0017.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0018.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0019.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/paper/batch-04/image-0020.jpg",
+        "class": "paper"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0001.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0002.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0003.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0004.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0005.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0006.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0007.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0008.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0009.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0010.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0011.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0012.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0013.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0014.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0015.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0016.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0017.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0018.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0019.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0020.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0021.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0022.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0023.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0024.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0025.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0026.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0027.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0028.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0029.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0030.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0031.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0032.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0033.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0034.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0035.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0036.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0037.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0038.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0039.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0040.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0041.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0042.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0043.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0044.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0045.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0046.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0047.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0048.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0049.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0050.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0051.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0052.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0053.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0054.jpg",
+        "class": "wood"
+      },
+      {
+        "path": "data/fusion/raw/vision/wood/batch-04/image-0055.jpg",
+        "class": "wood"
+      }
+    ]
+  }
+}

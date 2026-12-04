@@ -1,0 +1,46 @@
+Fashion-MNIST OFFICIAL_TEST_START samples=10000 checkpoint=<original_workspace>/software/python/fashion-MNIST/results/poisson_t32_h48_seed20261102/best_int8.pt
+checkpoint_sha256=20ed4ff2865131b1b85eec1b6155eeca16d5627abbd818ee634f5dc210ba448c
+encoding=xorshift32 hardware-matched INT8 T=32 seed=20263102+official_test_index
+Fashion-MNIST: encoding 10000 test images
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=256/10000 correct=225 accuracy=87.8906% class_scores_exact=2560/2560
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=512/10000 correct=449 accuracy=87.6953% class_scores_exact=5120/5120
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=768/10000 correct=667 accuracy=86.8490% class_scores_exact=7680/7680
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=1024/10000 correct=889 accuracy=86.8164% class_scores_exact=10240/10240
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=1280/10000 correct=1107 accuracy=86.4844% class_scores_exact=12800/12800
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=1536/10000 correct=1326 accuracy=86.3281% class_scores_exact=15360/15360
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=1792/10000 correct=1560 accuracy=87.0536% class_scores_exact=17920/17920
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=2048/10000 correct=1784 accuracy=87.1094% class_scores_exact=20480/20480
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=2304/10000 correct=2023 accuracy=87.8038% class_scores_exact=23040/23040
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=2560/10000 correct=2243 accuracy=87.6172% class_scores_exact=25600/25600
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=2816/10000 correct=2465 accuracy=87.5355% class_scores_exact=28160/28160
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=3072/10000 correct=2676 accuracy=87.1094% class_scores_exact=30720/30720
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=3328/10000 correct=2892 accuracy=86.8990% class_scores_exact=33280/33280
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=3584/10000 correct=3114 accuracy=86.8862% class_scores_exact=35840/35840
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=3840/10000 correct=3336 accuracy=86.8750% class_scores_exact=38400/38400
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=4096/10000 correct=3558 accuracy=86.8652% class_scores_exact=40960/40960
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=4352/10000 correct=3779 accuracy=86.8336% class_scores_exact=43520/43520
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=4608/10000 correct=4011 accuracy=87.0443% class_scores_exact=46080/46080
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=4864/10000 correct=4222 accuracy=86.8010% class_scores_exact=48640/48640
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=5120/10000 correct=4438 accuracy=86.6797% class_scores_exact=51200/51200
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=5376/10000 correct=4662 accuracy=86.7188% class_scores_exact=53760/53760
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=5632/10000 correct=4873 accuracy=86.5234% class_scores_exact=56320/56320
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=5888/10000 correct=5101 accuracy=86.6338% class_scores_exact=58880/58880
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=6144/10000 correct=5320 accuracy=86.5885% class_scores_exact=61440/61440
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=6400/10000 correct=5547 accuracy=86.6719% class_scores_exact=64000/64000
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=6656/10000 correct=5764 accuracy=86.5986% class_scores_exact=66560/66560
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=6912/10000 correct=5983 accuracy=86.5596% class_scores_exact=69120/69120
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=7168/10000 correct=6203 accuracy=86.5374% class_scores_exact=71680/71680
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=7424/10000 correct=6427 accuracy=86.5706% class_scores_exact=74240/74240
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=7680/10000 correct=6662 accuracy=86.7448% class_scores_exact=76800/76800
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=7936/10000 correct=6889 accuracy=86.8070% class_scores_exact=79360/79360
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=8192/10000 correct=7108 accuracy=86.7676% class_scores_exact=81920/81920
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=8448/10000 correct=7335 accuracy=86.8253% class_scores_exact=84480/84480
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=8704/10000 correct=7555 accuracy=86.7992% class_scores_exact=87040/87040
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=8960/10000 correct=7766 accuracy=86.6741% class_scores_exact=89600/89600
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=9216/10000 correct=7987 accuracy=86.6645% class_scores_exact=92160/92160
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=9472/10000 correct=8216 accuracy=86.7399% class_scores_exact=94720/94720
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=9728/10000 correct=8437 accuracy=86.7290% class_scores_exact=97280/97280
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=9984/10000 correct=8664 accuracy=86.7788% class_scores_exact=99840/99840
+Fashion-MNIST OFFICIAL_TEST_PROGRESS images=10000/10000 correct=8679 accuracy=86.7900% class_scores_exact=100000/100000
+Fashion-MNIST OFFICIAL_TEST_PASS correct=8679/10000 accuracy=86.7900% score_values=100000 score_mismatches=0 saved_predictions_exact=True
+elapsed_seconds=27.377 scope=hardware-matched software evaluation

@@ -1,0 +1,12 @@
+Independent int64 full-test audit: official 10000 images, hardware PRNG events
+INT64_TEST_PROGRESS checked=256/10000 scores_max_abs_error=0
+INT64_TEST_PROGRESS checked=1280/10000 scores_max_abs_error=0
+INT64_TEST_PROGRESS checked=2304/10000 scores_max_abs_error=0
+INT64_TEST_PROGRESS checked=3328/10000 scores_max_abs_error=0
+INT64_TEST_PROGRESS checked=4352/10000 scores_max_abs_error=0
+INT64_TEST_PROGRESS checked=5376/10000 scores_max_abs_error=0
+INT64_TEST_PROGRESS checked=6400/10000 scores_max_abs_error=0
+INT64_TEST_PROGRESS checked=7424/10000 scores_max_abs_error=0
+INT64_TEST_PROGRESS checked=8448/10000 scores_max_abs_error=0
+INT64_TEST_PROGRESS checked=9472/10000 scores_max_abs_error=0
+FULL_INTEGER_TEST_PASS images=10000 score_values=100000 max_abs_error=0 correct=8679 accuracy=86.79%

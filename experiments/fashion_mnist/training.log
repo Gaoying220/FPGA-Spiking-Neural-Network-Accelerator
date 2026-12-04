@@ -1,0 +1,44 @@
+Downloading https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/train-images-idx3-ubyte.gz
+Downloading https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/train-labels-idx1-ubyte.gz
+Downloading https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/t10k-images-idx3-ubyte.gz
+Downloading https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/t10k-labels-idx1-ubyte.gz
+poisson_t32_h48_seed20261102 ep=01/40 qat=False train=74.8836% val=81.4200% seconds=10.2
+poisson_t32_h48_seed20261102 ep=02/40 qat=False train=83.4945% val=82.9800% seconds=9.8
+poisson_t32_h48_seed20261102 ep=03/40 qat=False train=84.9564% val=84.2200% seconds=9.8
+poisson_t32_h48_seed20261102 ep=04/40 qat=False train=85.6509% val=84.9800% seconds=10.2
+poisson_t32_h48_seed20261102 ep=05/40 qat=False train=86.2182% val=85.4400% seconds=9.7
+poisson_t32_h48_seed20261102 ep=06/40 qat=False train=86.5564% val=85.5600% seconds=9.8
+poisson_t32_h48_seed20261102 ep=07/40 qat=False train=86.8055% val=86.2600% seconds=9.9
+poisson_t32_h48_seed20261102 ep=08/40 qat=False train=86.9127% val=86.2400% seconds=9.9
+poisson_t32_h48_seed20261102 ep=09/40 qat=False train=87.3455% val=85.7800% seconds=10.0
+poisson_t32_h48_seed20261102 ep=10/40 qat=False train=87.3418% val=86.2600% seconds=11.4
+poisson_t32_h48_seed20261102 ep=11/40 qat=False train=87.3709% val=86.9000% seconds=11.0
+poisson_t32_h48_seed20261102 ep=12/40 qat=False train=87.6600% val=86.1800% seconds=11.6
+poisson_t32_h48_seed20261102 ep=13/40 qat=False train=87.5818% val=86.1600% seconds=11.0
+poisson_t32_h48_seed20261102 ep=14/40 qat=False train=87.9527% val=86.2400% seconds=11.5
+poisson_t32_h48_seed20261102 ep=15/40 qat=False train=87.9655% val=86.5600% seconds=11.7
+poisson_t32_h48_seed20261102 ep=16/40 qat=False train=87.9564% val=86.0800% seconds=11.3
+poisson_t32_h48_seed20261102 ep=17/40 qat=False train=87.9891% val=86.5400% seconds=10.9
+poisson_t32_h48_seed20261102 ep=18/40 qat=False train=88.0836% val=86.4200% seconds=11.0
+poisson_t32_h48_seed20261102 ep=19/40 qat=False train=88.2945% val=86.6800% seconds=11.5
+poisson_t32_h48_seed20261102 ep=20/40 qat=False train=88.3091% val=87.0200% seconds=10.9
+poisson_t32_h48_seed20261102 ep=21/40 qat=False train=88.3091% val=86.9200% seconds=10.8
+poisson_t32_h48_seed20261102 ep=22/40 qat=False train=88.6145% val=86.5400% seconds=11.0
+poisson_t32_h48_seed20261102 ep=23/40 qat=False train=88.3927% val=86.9200% seconds=11.2
+poisson_t32_h48_seed20261102 ep=24/40 qat=False train=88.7436% val=86.6200% seconds=10.8
+poisson_t32_h48_seed20261102 ep=25/40 qat=False train=88.7345% val=87.0200% seconds=10.9
+poisson_t32_h48_seed20261102 ep=26/40 qat=True train=88.8273% val=86.8400% seconds=12.3
+poisson_t32_h48_seed20261102 ep=27/40 qat=True train=89.0218% val=87.1200% seconds=12.1
+poisson_t32_h48_seed20261102 ep=28/40 qat=True train=89.0673% val=86.9000% seconds=12.1
+poisson_t32_h48_seed20261102 ep=29/40 qat=True train=89.0145% val=87.3200% seconds=12.4
+poisson_t32_h48_seed20261102 ep=30/40 qat=True train=89.1600% val=86.9200% seconds=12.2
+poisson_t32_h48_seed20261102 ep=31/40 qat=True train=89.0927% val=87.1000% seconds=12.7
+poisson_t32_h48_seed20261102 ep=32/40 qat=True train=89.1182% val=87.2000% seconds=12.2
+poisson_t32_h48_seed20261102 ep=33/40 qat=True train=89.1673% val=87.5000% seconds=12.3
+poisson_t32_h48_seed20261102 ep=34/40 qat=True train=89.2618% val=87.1200% seconds=13.1
+poisson_t32_h48_seed20261102 ep=35/40 qat=True train=89.3055% val=87.2800% seconds=12.4
+poisson_t32_h48_seed20261102 ep=36/40 qat=True train=89.4309% val=87.3400% seconds=12.5
+poisson_t32_h48_seed20261102 ep=37/40 qat=True train=89.4618% val=87.3400% seconds=12.0
+poisson_t32_h48_seed20261102 ep=38/40 qat=True train=89.3582% val=87.0800% seconds=12.8
+poisson_t32_h48_seed20261102 ep=39/40 qat=True train=89.5836% val=87.4200% seconds=12.7
+poisson_t32_h48_seed20261102 ep=40/40 qat=True train=89.4418% val=87.2400% seconds=12.3

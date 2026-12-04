@@ -1,0 +1,117 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
+| Date         : Sat Nov  7 18:05:46 2026
+| Host         : LAPTOP-KJDDNFA8 running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file <original_workspace>/paper/publish/results_45dsp_20261107/fusion_core/utilization.rpt
+| Design       : snn_opt_top
+| Device       : xc7a200tfbg676-2
+| Speed File   : -2
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-----------------------------+----------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|           Instance          |              Module              | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++-----------------------------+----------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| snn_opt_top                 |                            (top) |       5219 |       5219 |       0 |    0 | 9544 |      0 |     27 |         45 |
+|   (snn_opt_top)             |                            (top) |        172 |        172 |       0 |    0 |  661 |      0 |      0 |          0 |
+|   g_hidden[0].u_pack        |                   snn_spike_pack |        200 |        200 |       0 |    0 |   40 |      0 |      0 |          0 |
+|   g_hidden[0].u_pe          |                    snn_hidden_pe |        802 |        802 |       0 |    0 | 2373 |      0 |      9 |         15 |
+|     (g_hidden[0].u_pe)      |                    snn_hidden_pe |        240 |        240 |       0 |    0 | 2212 |      0 |      0 |          0 |
+|     g_bram[0].u_rom         |                    snn_bram_pair |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[1].u_rom         |    snn_bram_pair__parameterized0 |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[2].u_rom         |    snn_bram_pair__parameterized1 |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[3].u_rom         |    snn_bram_pair__parameterized2 |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[4].u_rom         |    snn_bram_pair__parameterized3 |          0 |          0 |       0 |    0 |    0 |      0 |      1 |          0 |
+|     g_reduce_lif[0].u_lif   |                   snn_lif_one_40 |         36 |         36 |       0 |    0 |   41 |      0 |      0 |          0 |
+|     g_reduce_lif[1].u_lif   |                   snn_lif_one_41 |         29 |         29 |       0 |    0 |   41 |      0 |      0 |          0 |
+|     g_reduce_lif[2].u_lif   |                   snn_lif_one_42 |         39 |         39 |       0 |    0 |   41 |      0 |      0 |          0 |
+|     g_row[0].g_col[0].u_row |                 snn_input_dsp_43 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[0].g_col[1].u_row |                 snn_input_dsp_44 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[0].g_col[2].u_row |                 snn_input_dsp_45 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[1].g_col[0].u_row | snn_input_dsp__parameterized0_46 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[1].g_col[1].u_row | snn_input_dsp__parameterized0_47 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[1].g_col[2].u_row | snn_input_dsp__parameterized0_48 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[2].g_col[0].u_row | snn_input_dsp__parameterized0_49 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[2].g_col[1].u_row | snn_input_dsp__parameterized0_50 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[2].g_col[2].u_row | snn_input_dsp__parameterized0_51 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[3].g_col[0].u_row | snn_input_dsp__parameterized0_52 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[3].g_col[1].u_row | snn_input_dsp__parameterized0_53 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[3].g_col[2].u_row | snn_input_dsp__parameterized0_54 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[4].g_col[0].u_row | snn_input_dsp__parameterized0_55 |         18 |         18 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[4].g_col[1].u_row | snn_input_dsp__parameterized0_56 |         18 |         18 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[4].g_col[2].u_row | snn_input_dsp__parameterized0_57 |         18 |         18 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     u_lif_phase3            |                   snn_lif_one_58 |         32 |         32 |       0 |    0 |   38 |      0 |      0 |          0 |
+|   g_hidden[1].u_pack        |                 snn_spike_pack_0 |        188 |        188 |       0 |    0 |   28 |      0 |      0 |          0 |
+|   g_hidden[1].u_pe          |    snn_hidden_pe__parameterized0 |        791 |        791 |       0 |    0 | 2243 |      0 |      9 |         15 |
+|     (g_hidden[1].u_pe)      |    snn_hidden_pe__parameterized0 |        234 |        234 |       0 |    0 | 2086 |      0 |      0 |          0 |
+|     g_bram[0].u_rom         |    snn_bram_pair__parameterized4 |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[1].u_rom         |    snn_bram_pair__parameterized5 |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[2].u_rom         |    snn_bram_pair__parameterized6 |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[3].u_rom         |    snn_bram_pair__parameterized7 |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[4].u_rom         |    snn_bram_pair__parameterized8 |          0 |          0 |       0 |    0 |    0 |      0 |      1 |          0 |
+|     g_reduce_lif[0].u_lif   |                   snn_lif_one_21 |         30 |         30 |       0 |    0 |   38 |      0 |      0 |          0 |
+|     g_reduce_lif[1].u_lif   |                   snn_lif_one_22 |         30 |         30 |       0 |    0 |   38 |      0 |      0 |          0 |
+|     g_reduce_lif[2].u_lif   |                   snn_lif_one_23 |         41 |         41 |       0 |    0 |   42 |      0 |      0 |          0 |
+|     g_row[0].g_col[0].u_row |                 snn_input_dsp_24 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[0].g_col[1].u_row |                 snn_input_dsp_25 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[0].g_col[2].u_row |                 snn_input_dsp_26 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[1].g_col[0].u_row | snn_input_dsp__parameterized0_27 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[1].g_col[1].u_row | snn_input_dsp__parameterized0_28 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[1].g_col[2].u_row | snn_input_dsp__parameterized0_29 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[2].g_col[0].u_row | snn_input_dsp__parameterized0_30 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[2].g_col[1].u_row | snn_input_dsp__parameterized0_31 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[2].g_col[2].u_row | snn_input_dsp__parameterized0_32 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[3].g_col[0].u_row | snn_input_dsp__parameterized0_33 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[3].g_col[1].u_row | snn_input_dsp__parameterized0_34 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[3].g_col[2].u_row | snn_input_dsp__parameterized0_35 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[4].g_col[0].u_row | snn_input_dsp__parameterized0_36 |         18 |         18 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[4].g_col[1].u_row | snn_input_dsp__parameterized0_37 |         18 |         18 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[4].g_col[2].u_row | snn_input_dsp__parameterized0_38 |         18 |         18 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     u_lif_phase3            |                   snn_lif_one_39 |         32 |         32 |       0 |    0 |   39 |      0 |      0 |          0 |
+|   g_hidden[2].u_pack        |                 snn_spike_pack_1 |        204 |        204 |       0 |    0 |   28 |      0 |      0 |          0 |
+|   g_hidden[2].u_pe          |    snn_hidden_pe__parameterized1 |        787 |        787 |       0 |    0 | 2227 |      0 |      9 |         15 |
+|     (g_hidden[2].u_pe)      |    snn_hidden_pe__parameterized1 |        234 |        234 |       0 |    0 | 2070 |      0 |      0 |          0 |
+|     g_bram[0].u_rom         |    snn_bram_pair__parameterized9 |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[1].u_rom         |   snn_bram_pair__parameterized10 |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[2].u_rom         |   snn_bram_pair__parameterized11 |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[3].u_rom         |   snn_bram_pair__parameterized12 |          0 |          0 |       0 |    0 |    0 |      0 |      2 |          0 |
+|     g_bram[4].u_rom         |   snn_bram_pair__parameterized13 |          0 |          0 |       0 |    0 |    0 |      0 |      1 |          0 |
+|     g_reduce_lif[0].u_lif   |                      snn_lif_one |         30 |         30 |       0 |    0 |   38 |      0 |      0 |          0 |
+|     g_reduce_lif[1].u_lif   |                    snn_lif_one_5 |         30 |         30 |       0 |    0 |   38 |      0 |      0 |          0 |
+|     g_reduce_lif[2].u_lif   |                    snn_lif_one_6 |         41 |         41 |       0 |    0 |   42 |      0 |      0 |          0 |
+|     g_row[0].g_col[0].u_row |                    snn_input_dsp |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[0].g_col[1].u_row |                  snn_input_dsp_7 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[0].g_col[2].u_row |                  snn_input_dsp_8 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[1].g_col[0].u_row |    snn_input_dsp__parameterized0 |         30 |         30 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[1].g_col[1].u_row |  snn_input_dsp__parameterized0_9 |         30 |         30 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[1].g_col[2].u_row | snn_input_dsp__parameterized0_10 |         31 |         31 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[2].g_col[0].u_row | snn_input_dsp__parameterized0_11 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[2].g_col[1].u_row | snn_input_dsp__parameterized0_12 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[2].g_col[2].u_row | snn_input_dsp__parameterized0_13 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[3].g_col[0].u_row | snn_input_dsp__parameterized0_14 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[3].g_col[1].u_row | snn_input_dsp__parameterized0_15 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[3].g_col[2].u_row | snn_input_dsp__parameterized0_16 |         32 |         32 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[4].g_col[0].u_row | snn_input_dsp__parameterized0_17 |         18 |         18 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[4].g_col[1].u_row | snn_input_dsp__parameterized0_18 |         18 |         18 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     g_row[4].g_col[2].u_row | snn_input_dsp__parameterized0_19 |         18 |         18 |       0 |    0 |    0 |      0 |      0 |          1 |
+|     u_lif_phase3            |                   snn_lif_one_20 |         32 |         32 |       0 |    0 |   39 |      0 |      0 |          0 |
+|   u_output                  |                    snn_output_pe |       2093 |       2093 |       0 |    0 | 1944 |      0 |      0 |          0 |
+|     (u_output)              |                    snn_output_pe |        876 |        876 |       0 |    0 |  972 |      0 |      0 |          0 |
+|     g_time[0].u_lif         |                   snn_output_lif |        206 |        206 |       0 |    0 |  243 |      0 |      0 |          0 |
+|     g_time[1].u_lif         |                 snn_output_lif_2 |        287 |        287 |       0 |    0 |  243 |      0 |      0 |          0 |
+|     g_time[2].u_lif         |                 snn_output_lif_3 |        205 |        205 |       0 |    0 |  243 |      0 |      0 |          0 |
+|     g_time[3].u_lif         |                 snn_output_lif_4 |        519 |        519 |       0 |    0 |  243 |      0 |      0 |          0 |
++-----------------------------+----------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

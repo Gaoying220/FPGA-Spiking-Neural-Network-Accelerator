@@ -1,0 +1,104 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sun Nov  8 17:54:20 2026
+# Process ID: 23308
+# Current directory: <original_workspace>/fpga/nscscc-team/run_vivado/power_est
+# Command line: xsim.exe -log loongson_xsim_10cases.log -mode tcl -source {xsim.dir/loongson_power_post_route/xsim_script.tcl}
+# Log file: <original_workspace>/fpga/nscscc-team/run_vivado/power_est/loongson_xsim_10cases.log
+# Journal file: <original_workspace>/fpga/nscscc-team/run_vivado/power_est/xsim.jou
+# Running On: LAPTOP-KJDDNFA8, OS: Windows, CPU Frequency: 3187 MHz, CPU Physical cores: 12, Host memory: 34071 MB
+#-----------------------------------------------------------
+source xsim.dir/loongson_power_post_route/xsim_script.tcl
+# xsim {loongson_power_post_route} -testplusarg VECTORS=<original_workspace>/fpga/nscscc-team/run_vivado/power_est/vectors -autoloadwcfg -tclbatch {capture_saif.tcl}
+Time resolution is 1 fs
+source capture_saif.tcl
+## set root [file dirname [file normalize [info script]]]
+## set saif_file [file join $root loongson_active_10cases.saif]
+## open_saif $saif_file
+## log_saif [get_objects -r *]
+## run all
+WARNING: file design.txt could not be opened
+ *** Warning: The analog data file design.txt for XADC instance tb_loongson_power.dut./ddr3.u_axi_wrap_ddr .mig_axi.u_mig_axi_32_mig./temp_mon_enabled.u_tempmon ./xadc_supplied_temperature.XADC_inst  was not found. Use the SIM_MONITOR_FILE parameter to specify the analog data file name or use the default name: design.txt.
+
+POWER_CASE_START sample=1/10 case=0 time_ns=240
+POWER_SCORE_PASS sample=1 case=0 class=0 expected=82445 actual=82445
+POWER_SCORE_PASS sample=1 case=0 class=1 expected=-34455 actual=-34455
+POWER_SCORE_PASS sample=1 case=0 class=2 expected=4557 actual=4557
+POWER_SCORE_PASS sample=1 case=0 class=3 expected=-71074 actual=-71074
+POWER_SCORE_PASS sample=1 case=0 class=4 expected=-44200 actual=-44200
+POWER_CASE_PASS sample=1/10 case=0 clocks_observed=1055 pred=0 logits_bit_exact=1
+POWER_CASE_START sample=2/10 case=4 time_ns=10830
+POWER_SCORE_PASS sample=2 case=4 class=0 expected=47170 actual=47170
+POWER_SCORE_PASS sample=2 case=4 class=1 expected=-27773 actual=-27773
+POWER_SCORE_PASS sample=2 case=4 class=2 expected=30982 actual=30982
+POWER_SCORE_PASS sample=2 case=4 class=3 expected=-55851 actual=-55851
+POWER_SCORE_PASS sample=2 case=4 class=4 expected=-51304 actual=-51304
+POWER_CASE_PASS sample=2/10 case=4 clocks_observed=1055 pred=0 logits_bit_exact=1
+POWER_CASE_START sample=3/10 case=8 time_ns=21420
+POWER_SCORE_PASS sample=3 case=8 class=0 expected=-45290 actual=-45290
+POWER_SCORE_PASS sample=3 case=8 class=1 expected=73045 actual=73045
+POWER_SCORE_PASS sample=3 case=8 class=2 expected=11446 actual=11446
+POWER_SCORE_PASS sample=3 case=8 class=3 expected=-12737 actual=-12737
+POWER_SCORE_PASS sample=3 case=8 class=4 expected=-69829 actual=-69829
+POWER_CASE_PASS sample=3/10 case=8 clocks_observed=1055 pred=1 logits_bit_exact=1
+POWER_CASE_START sample=4/10 case=12 time_ns=32010
+POWER_SCORE_PASS sample=4 case=12 class=0 expected=-21885 actual=-21885
+POWER_SCORE_PASS sample=4 case=12 class=1 expected=15563 actual=15563
+POWER_SCORE_PASS sample=4 case=12 class=2 expected=48475 actual=48475
+POWER_SCORE_PASS sample=4 case=12 class=3 expected=-25201 actual=-25201
+POWER_SCORE_PASS sample=4 case=12 class=4 expected=-42675 actual=-42675
+POWER_CASE_PASS sample=4/10 case=12 clocks_observed=1055 pred=2 logits_bit_exact=1
+POWER_CASE_START sample=5/10 case=16 time_ns=42600
+POWER_SCORE_PASS sample=5 case=16 class=0 expected=-32549 actual=-32549
+POWER_SCORE_PASS sample=5 case=16 class=1 expected=-35733 actual=-35733
+POWER_SCORE_PASS sample=5 case=16 class=2 expected=52989 actual=52989
+POWER_SCORE_PASS sample=5 case=16 class=3 expected=-75334 actual=-75334
+POWER_SCORE_PASS sample=5 case=16 class=4 expected=163 actual=163
+POWER_CASE_PASS sample=5/10 case=16 clocks_observed=1055 pred=2 logits_bit_exact=1
+POWER_CASE_START sample=6/10 case=24 time_ns=53190
+POWER_SCORE_PASS sample=6 case=24 class=0 expected=-176332 actual=-176332
+POWER_SCORE_PASS sample=6 case=24 class=1 expected=-11150 actual=-11150
+POWER_SCORE_PASS sample=6 case=24 class=2 expected=-54274 actual=-54274
+POWER_SCORE_PASS sample=6 case=24 class=3 expected=116519 actual=116519
+POWER_SCORE_PASS sample=6 case=24 class=4 expected=-71935 actual=-71935
+POWER_CASE_PASS sample=6/10 case=24 clocks_observed=1055 pred=3 logits_bit_exact=1
+POWER_CASE_START sample=7/10 case=32 time_ns=63780
+POWER_SCORE_PASS sample=7 case=32 class=0 expected=-65618 actual=-65618
+POWER_SCORE_PASS sample=7 case=32 class=1 expected=-106918 actual=-106918
+POWER_SCORE_PASS sample=7 case=32 class=2 expected=-42363 actual=-42363
+POWER_SCORE_PASS sample=7 case=32 class=3 expected=-83620 actual=-83620
+POWER_SCORE_PASS sample=7 case=32 class=4 expected=112255 actual=112255
+POWER_CASE_PASS sample=7/10 case=32 clocks_observed=1055 pred=4 logits_bit_exact=1
+POWER_CASE_START sample=8/10 case=40 time_ns=74370
+POWER_SCORE_PASS sample=8 case=40 class=0 expected=-12369 actual=-12369
+POWER_SCORE_PASS sample=8 case=40 class=1 expected=17343 actual=17343
+POWER_SCORE_PASS sample=8 case=40 class=2 expected=6511 actual=6511
+POWER_SCORE_PASS sample=8 case=40 class=3 expected=17769 actual=17769
+POWER_SCORE_PASS sample=8 case=40 class=4 expected=-34474 actual=-34474
+POWER_CASE_PASS sample=8/10 case=40 clocks_observed=1055 pred=3 logits_bit_exact=1
+POWER_CASE_START sample=9/10 case=46 time_ns=84960
+POWER_SCORE_PASS sample=9 case=46 class=0 expected=58054 actual=58054
+POWER_SCORE_PASS sample=9 case=46 class=1 expected=-30631 actual=-30631
+POWER_SCORE_PASS sample=9 case=46 class=2 expected=10595 actual=10595
+POWER_SCORE_PASS sample=9 case=46 class=3 expected=-51908 actual=-51908
+POWER_SCORE_PASS sample=9 case=46 class=4 expected=-28189 actual=-28189
+POWER_CASE_PASS sample=9/10 case=46 clocks_observed=1055 pred=0 logits_bit_exact=1
+POWER_CASE_START sample=10/10 case=47 time_ns=95550
+POWER_SCORE_PASS sample=10 case=47 class=0 expected=-18773 actual=-18773
+POWER_SCORE_PASS sample=10 case=47 class=1 expected=-60511 actual=-60511
+POWER_SCORE_PASS sample=10 case=47 class=2 expected=-8069 actual=-8069
+POWER_SCORE_PASS sample=10 case=47 class=3 expected=-52288 actual=-52288
+POWER_SCORE_PASS sample=10 case=47 class=4 expected=-5890 actual=-5890
+POWER_CASE_PASS sample=10/10 case=47 clocks_observed=1055 pred=4 logits_bit_exact=1
+POWER_ACTIVE_PASS cases=10 scores=50 resets=1 cpu_held_reset=1 sdf=0
+$finish called at time : 106140 ns : File "<original_workspace>/fpga/nscscc-team/run_vivado/power_est/tb_loongson_power.sv" Line 143
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:10:51 . Memory (MB): peak = 250.023 ; gain = 0.000
+## close_saif
+## puts "LOONGSON_10CASE_SAIF_CAPTURED $saif_file"
+LOONGSON_10CASE_SAIF_CAPTURED <original_workspace>/fpga/nscscc-team/run_vivado/power_est/loongson_active_10cases.saif
+## quit
+INFO: xsimkernel Simulation Memory Usage: 395496 KB (Peak: 395496 KB), Simulation CPU Usage: 628937 ms
+INFO: [Common 17-206] Exiting xsim at Sun Nov  8 18:05:15 2026...

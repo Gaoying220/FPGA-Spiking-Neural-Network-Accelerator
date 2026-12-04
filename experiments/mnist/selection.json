@@ -1,0 +1,19 @@
+{
+  "rule": "Highest int8 validation accuracy, then lowest validation loss, before reading official test labels for evaluation",
+  "selected_checkpoint": "<original_workspace>/software/python/MNIST/results/poisson_t32_h48_seed20261102/best_int8.pt",
+  "sha256": "3f399a14a1b0e11ed3e6ab4fe10a2959ee85a33a4b5785a0353798f9de9390a9",
+  "candidates": [
+    {
+      "checkpoint": "<original_workspace>/software/python/MNIST/results/poisson_t32_h48_seed20261102/best_int8.pt",
+      "validation_accuracy": 0.9658
+    },
+    {
+      "checkpoint": "<original_workspace>/software/python/MNIST/results/ttfs_t16_h48_seed20261102/best_int8.pt",
+      "validation_accuracy": 0.8758
+    },
+    {
+      "checkpoint": "<original_workspace>/software/python/MNIST/results/ttfs_t32_h48_seed20261102/best_int8.pt",
+      "validation_accuracy": 0.8384
+    }
+  ]
+}

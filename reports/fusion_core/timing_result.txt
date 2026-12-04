@@ -1,0 +1,5 @@
+period_ns=10.000
+setup_slack_ns=2.696
+hold_slack_ns=0.098
+dsp=45
+physical_optimization=false

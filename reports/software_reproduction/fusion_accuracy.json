@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "dataset": "Visual-tactile fusion",
+  "windows": 5272,
+  "correct": 5163,
+  "accuracy": 0.9793247344461306,
+  "score_values_checked": 26360,
+  "previous_integer_scores_exact": true,
+  "previous_predictions_exact": true,
+  "deployed_rom_hashes_checked": true,
+  "checkpoint_sha256": "18479625d30d817dbc96bde799666e4af1083f6b4129db1c84d59c448816ecc0",
+  "validation_pairing_sha256": "5fbfb19b0712105bdc405d05b308811eba3e9eba88d65a4aafc093c756b82c19",
+  "input_sha256": {
+    "val_frames.npy": "1307ca86d3ec509d8e9d17afe2f12bef9f7093cc99c662f88e58034569b5192a",
+    "val_index.npz": "1a99c200d770cec0a89acf7312c18650b314f74526f72b109be2740f95fc815d"
+  },
+  "elapsed_seconds": 2.796,
+  "scope": "CPU integer software on checkpoint-selection validation; class-paired records, not an independent specimen-matched test or a board accuracy measurement."
+}

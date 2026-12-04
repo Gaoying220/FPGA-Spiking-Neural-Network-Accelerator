@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "samples": 5272,
+  "correct": 5163,
+  "accuracy": 0.9793247344461306,
+  "all_class_scores_exact": true,
+  "raw_captures_checked": true,
+  "scope": "Integer software on class-paired checkpoint-selection validation; not an independent specimen test."
+}

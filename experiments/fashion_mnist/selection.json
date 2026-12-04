@@ -1,0 +1,11 @@
+{
+  "rule": "Highest int8 validation accuracy, then lowest validation loss, before reading official test labels for evaluation",
+  "selected_checkpoint": "<original_workspace>/software/python/fashion-MNIST/results/poisson_t32_h48_seed20261102/best_int8.pt",
+  "sha256": "20ed4ff2865131b1b85eec1b6155eeca16d5627abbd818ee634f5dc210ba448c",
+  "candidates": [
+    {
+      "checkpoint": "<original_workspace>/software/python/fashion-MNIST/results/poisson_t32_h48_seed20261102/best_int8.pt",
+      "validation_accuracy": 0.875
+    }
+  ]
+}
